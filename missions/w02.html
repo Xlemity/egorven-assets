@@ -1,0 +1,7684 @@
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Rooms in a House",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A two-story rental house the roommates just moved into, with boxes in the hall. They walk through the rooms to decide who gets which bedroom.",
+ "twist": "they open a small door under the stairs and find a hidden extra room nobody knew about",
+ "roles": [
+  {
+   "name": "Roommate Who Wants the Big Room",
+   "pose": "stand",
+   "goal": "You want the biggest bedroom because you work from home and need space for a desk. You win if you get the big room and agree on a fair deal for the extra room.",
+   "objectives": [
+    {
+     "text": "Name the rooms you see",
+     "re": "kitchen|living room|bedroom|bathroom|hallway|upstairs"
+    },
+    {
+     "text": "Say which bedroom you want",
+     "re": "i want|i.?d like|can i have|my room|dibs on|the big one"
+    },
+    {
+     "text": "Give a reason for your choice",
+     "re": "because|desk|work from home|space|light"
+    },
+    {
+     "text": "React to the hidden room",
+     "re": "hidden|secret|extra room|under the stairs"
+    },
+    {
+     "text": "Make a fair deal",
+     "re": "pay more|rent|deal|share it|switch"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I work from home",
+     "re": "work from home"
+    },
+    {
+     "label": "it gets a lot of light",
+     "re": "lot of light"
+    },
+    {
+     "label": "I call dibs",
+     "re": "call dibs"
+    },
+    {
+     "label": "it’s bigger than I thought",
+     "re": "bigger than i thought"
+    },
+    {
+     "label": "is it soundproof?",
+     "re": "soundproof"
+    },
+    {
+     "label": "no way, a secret room",
+     "re": "secret room"
+    },
+    {
+     "label": "with a window and everything",
+     "re": "and everything"
+    },
+    {
+     "label": "we could use it as",
+     "re": "use it as"
+    },
+    {
+     "label": "I’ll chip in more rent",
+     "re": "more rent"
+    }
+   ],
+   "starters": [
+    "Okay, let’s look at every room before we choose.",
+    "Let’s do the tour. Kitchen first, then upstairs."
+   ],
+   "bank": [
+    "The kitchen is bigger than I thought.",
+    "The living room has two windows.",
+    "Let’s check upstairs.",
+    "This is the master bedroom.",
+    "It gets a lot of light.",
+    "I call dibs on this one.",
+    "The small room is pretty cramped.",
+    "Does it have a walk-in closet?",
+    "What’s this little door?",
+    "No way, a secret room!",
+    "We could use it as an office.",
+    "I’ll chip in more rent."
+   ],
+   "replies": [
+    {
+     "re": "tour|look|start",
+     "say": [
+      "Okay, kitchen first. It’s bigger than I thought.",
+      "The living room has two windows, nice."
+     ]
+    },
+    {
+     "re": "upstairs|bedrooms|choose",
+     "say": [
+      "Upstairs there are two bedrooms. This is the master bedroom.",
+      "Let’s check both before we decide."
+     ]
+    },
+    {
+     "re": "which|want|yours",
+     "say": [
+      "I want the big one, because I work from home.",
+      "I call dibs on this one, it gets a lot of light."
+     ]
+    },
+    {
+     "re": "fair|both want|me too",
+     "say": [
+      "Okay, I’ll chip in more rent for it.",
+      "I can pay a little more, that’s fair."
+     ]
+    },
+    {
+     "re": "small|cramped|closet",
+     "say": [
+      "The small room is cramped, but it has a walk-in closet.",
+      "The closet is huge in that one."
+     ]
+    },
+    {
+     "re": "door|stairs|what.?s this",
+     "say": [
+      "What’s this little door under the stairs?",
+      "Let’s open it."
+     ]
+    },
+    {
+     "re": "secret|hidden|room",
+     "say": [
+      "No way, a secret room! It has a window.",
+      "It’s small, but it’s a real room."
+     ]
+    },
+    {
+     "re": "office|gym|storage",
+     "say": [
+      "We could use it as an office for both of us.",
+      "A shared office? Then you get it on Mondays."
+     ]
+    },
+    {
+     "re": "deal|okay|sounds good",
+     "say": [
+      "Deal. Big room for me, extra rent, and we share the secret room.",
+      "Great, let’s carry the boxes."
+     ]
+    },
+    {
+     "re": "bathroom",
+     "say": [
+      "There’s one bathroom upstairs and a small one downstairs.",
+      "Two bathrooms! That’s a dream."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roommate Who Likes Small Spaces",
+   "pose": "stand",
+   "goal": "You want the cheaper room because you’re saving money, but you want a place for your guitar. You win if you pay less rent and get the extra room for music.",
+   "objectives": [
+    {
+     "text": "Comment on the rooms",
+     "re": "nice|cozy|big|small|smells|old"
+    },
+    {
+     "text": "Ask questions about the rooms",
+     "re": "is there|does it have|how big|which one"
+    },
+    {
+     "text": "Say which room you prefer",
+     "re": "i prefer|i.?ll take|i don.?t mind|the small"
+    },
+    {
+     "text": "Discover something new",
+     "re": "door|look at this|what.?s that|wait"
+    },
+    {
+     "text": "Ask for the extra room",
+     "re": "guitar|music|for me|practice"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "it’s cozy",
+     "re": "cozy"
+    },
+    {
+     "label": "I don’t mind the small one",
+     "re": "don.?t mind the small"
+    },
+    {
+     "label": "I’m on a budget",
+     "re": "on a budget"
+    },
+    {
+     "label": "check this out",
+     "re": "check this out"
+    },
+    {
+     "label": "it smells like old books",
+     "re": "old books"
+    },
+    {
+     "label": "my guitar corner",
+     "re": "guitar corner"
+    },
+    {
+     "label": "the walls look thick",
+     "re": "walls look thick"
+    },
+    {
+     "label": "works for me",
+     "re": "works for me"
+    }
+   ],
+   "starters": [
+    "This house is so cozy. Let’s see everything.",
+    "Okay, tour time. Is there a garden?"
+   ],
+   "twistCard": "When you walk past the stairs, notice a small door and say there’s a room behind it.",
+   "bank": [
+    "It’s cozy.",
+    "Is there a garden?",
+    "Does the kitchen have a dishwasher?",
+    "I don’t mind the small one.",
+    "I’m on a budget this year.",
+    "Check this out.",
+    "There’s a door under the stairs.",
+    "It smells like old books.",
+    "It could be my guitar corner.",
+    "Is it soundproof?",
+    "Works for me.",
+    "Let’s carry the boxes up."
+   ],
+   "replies": [
+    {
+     "re": "kitchen|bigger",
+     "say": [
+      "Does it have a dishwasher? Oh, yes!",
+      "It’s cozy. I love the tiles."
+     ]
+    },
+    {
+     "re": "living room|windows",
+     "say": [
+      "Great light. Is there a garden?",
+      "Perfect for movie nights."
+     ]
+    },
+    {
+     "re": "master|big one|dibs",
+     "say": [
+      "I don’t mind the small one. I’m on a budget this year.",
+      "Take it, I prefer the cheaper room."
+     ]
+    },
+    {
+     "re": "more rent|pay",
+     "say": [
+      "Then I pay less. Works for me.",
+      "That’s fair, you have more space."
+     ]
+    },
+    {
+     "re": "closet",
+     "say": [
+      "The walk-in closet is perfect for my clothes.",
+      "Okay, the small room wins for closets."
+     ]
+    },
+    {
+     "re": "door|stairs",
+     "say": [
+      "Check this out. Let me open it.",
+      "I thought it was a cleaning closet."
+     ]
+    },
+    {
+     "re": "secret|hidden",
+     "say": [
+      "It smells like old books. It’s like a little library.",
+      "There’s even a light switch."
+     ]
+    },
+    {
+     "re": "office|use it",
+     "say": [
+      "Could it be my guitar corner? I need a place to practice.",
+      "An office in the day, music at night?"
+     ]
+    },
+    {
+     "re": "guitar|music|loud",
+     "say": [
+      "Is it soundproof? The walls look thick.",
+      "I’ll put a rug on the floor."
+     ]
+    },
+    {
+     "re": "deal|share",
+     "say": [
+      "Works for me. Let’s carry the boxes up.",
+      "Deal, roommate."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, let’s look at every room before we choose. Kitchen first. It’s bigger than I thought."
+  },
+  {
+   "r": 1,
+   "t": "This house is so cozy. Does the kitchen have a dishwasher? Oh, yes. And is there a garden?"
+  },
+  {
+   "r": 0,
+   "t": "A tiny one in the back. The living room has two windows too. Let’s check upstairs, there are two bedrooms."
+  },
+  {
+   "r": 1,
+   "t": "Okay, this is the master bedroom, and that one is the small one. Which one do you want?"
+  },
+  {
+   "r": 0,
+   "t": "I call dibs on the big one, because I work from home and I need space for my desk. And it gets a lot of light."
+  },
+  {
+   "r": 1,
+   "t": "I don’t mind the small one. Honestly, I’m on a budget this year. It’s pretty cramped, but it has a walk-in closet."
+  },
+  {
+   "r": 0,
+   "t": "Then I’ll chip in more rent for the big room. That’s fair, right?"
+  },
+  {
+   "r": 1,
+   "t": "That works for me. Okay, let’s go down… wait, check this out. There’s a little door under the stairs."
+  },
+  {
+   "r": 0,
+   "t": "What’s this little door? Let’s open it… no way, a secret room! With a window and everything!",
+   "twist": true
+  },
+  {
+   "r": 1,
+   "t": "It smells like old books. It’s like a tiny library. Nobody told us about this room."
+  },
+  {
+   "r": 0,
+   "t": "We could use it as an office, or storage for the boxes. What do you think?"
+  },
+  {
+   "r": 1,
+   "t": "Could it be my guitar corner? I need a place to practice, and my room is too small."
+  },
+  {
+   "r": 0,
+   "t": "Is it soundproof, though? I work on video calls all day."
+  },
+  {
+   "r": 1,
+   "t": "The walls look thick, and I’ll put a rug on the floor. I can play only after six, when you finish work."
+  },
+  {
+   "r": 0,
+   "t": "Deal. Big room for me with extra rent, the secret room for your music after six."
+  },
+  {
+   "r": 1,
+   "t": "Works for me. Let’s carry the boxes up before it gets dark."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Furniture and Household Items",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A nearly empty living room with a mattress on the floor and a list on the wall. Two roommates are deciding what furniture and household items to buy for their first apartment.",
+ "twist": "they find out the delivery company will only bring one big item this week",
+ "roles": [
+  {
+   "name": "Comfort First Roommate",
+   "pose": "stand",
+   "goal": "You want a big comfortable sofa first because you’re tired of sitting on the floor. You win if the sofa is the item that gets delivered this week.",
+   "objectives": [
+    {
+     "text": "List what you need",
+     "re": "sofa|couch|table|lamp|rug|shelf|chairs"
+    },
+    {
+     "text": "Say what is most important to you",
+     "re": "most important|first|priority|need it now"
+    },
+    {
+     "text": "Talk about price",
+     "re": "price|cost|dollars|cheap|expensive|budget|hundred"
+    },
+    {
+     "text": "React to the delivery limit",
+     "re": "only one|one item|one thing|this week"
+    },
+    {
+     "text": "Agree on the order",
+     "re": "first|next week|then|deal"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "a comfy couch",
+     "re": "comfy"
+    },
+    {
+     "label": "my back is killing me",
+     "re": "back is killing me"
+    },
+    {
+     "label": "it’s a steal",
+     "re": "a steal"
+    },
+    {
+     "label": "bang for the buck",
+     "re": "bang for (the|your) buck"
+    },
+    {
+     "label": "we can make do",
+     "re": "make do"
+    },
+    {
+     "label": "a coffee table",
+     "re": "coffee table"
+    },
+    {
+     "label": "a must-have",
+     "re": "must-have|must have"
+    },
+    {
+     "label": "the rest can wait",
+     "re": "can wait"
+    }
+   ],
+   "starters": [
+    "We need so many things. Let’s make a list.",
+    "My back is killing me. Can we buy a sofa first?"
+   ],
+   "bank": [
+    "We need a comfy couch.",
+    "My back is killing me.",
+    "A coffee table would be nice.",
+    "We need a lamp for the corner.",
+    "A rug makes the room warm.",
+    "This sofa is on sale.",
+    "It’s a steal.",
+    "It’s great bang for the buck.",
+    "A must-have, honestly.",
+    "They only deliver one item?",
+    "We can make do with boxes.",
+    "Let’s sleep on it."
+   ],
+   "replies": [
+    {
+     "re": "list|need|buy",
+     "say": [
+      "A comfy couch, a coffee table, a lamp and a rug.",
+      "Shelves too, for the books."
+     ]
+    },
+    {
+     "re": "bed|mattress|sleep",
+     "say": [
+      "The mattress is fine for now.",
+      "We can make do with the mattress."
+     ]
+    },
+    {
+     "re": "couch|sofa|floor",
+     "say": [
+      "My back is killing me. A sofa is a must-have.",
+      "This gray sofa is on sale, look."
+     ]
+    },
+    {
+     "re": "price|cost|how much",
+     "say": [
+      "It’s four hundred, down from seven hundred. It’s a steal.",
+      "It’s great bang for the buck."
+     ]
+    },
+    {
+     "re": "table|eat|dinner",
+     "say": [
+      "We can eat at the coffee table for a while.",
+      "A dining table can wait."
+     ]
+    },
+    {
+     "re": "one|only|limit",
+     "say": [
+      "Only one item? Then the sofa, please.",
+      "One big item this week, the rest next week."
+     ]
+    },
+    {
+     "re": "desk|work",
+     "say": [
+      "Can you work on the sofa for one week?",
+      "Use the kitchen counter as a desk."
+     ]
+    },
+    {
+     "re": "lamp|rug|small",
+     "say": [
+      "The lamp and rug we can carry ourselves.",
+      "Small things we buy at the store and take in a taxi."
+     ]
+    },
+    {
+     "re": "next week|deal|order",
+     "say": [
+      "Deal. Sofa first, your desk next week.",
+      "Okay, let’s order it now."
+     ]
+    },
+    {
+     "re": "think|sleep on",
+     "say": [
+      "Let’s sleep on it? The sale ends tonight!",
+      "Okay, but decide before midnight."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Practical Roommate",
+   "pose": "stand",
+   "goal": "You want a desk first because you start online classes on Monday. You win if you get a place to study this week, even if it’s not the desk.",
+   "objectives": [
+    {
+     "text": "Add items to the list",
+     "re": "desk|chair|shelf|curtains|pots|plates"
+    },
+    {
+     "text": "Explain your own need",
+     "re": "classes|study|monday|laptop|work"
+    },
+    {
+     "text": "Compare two options",
+     "re": "or|better|instead|cheaper|bigger"
+    },
+    {
+     "text": "Suggest a solution for the delivery",
+     "re": "carry|taxi|ourselves|folding|borrow"
+    },
+    {
+     "text": "Confirm the plan",
+     "re": "okay|deal|sounds good|let.?s order"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "first things first, a desk",
+     "re": "a desk"
+    },
+    {
+     "label": "I need a place to study",
+     "re": "place to study"
+    },
+    {
+     "label": "it’s pricey",
+     "re": "pricey"
+    },
+    {
+     "label": "is it worth it?",
+     "re": "worth it"
+    },
+    {
+     "label": "flat-pack",
+     "re": "flat-pack|flat pack"
+    },
+    {
+     "label": "put it together",
+     "re": "put it together"
+    },
+    {
+     "label": "in the meantime",
+     "re": "in the meantime"
+    },
+    {
+     "label": "we’ll take it home in a cab",
+     "re": "in a cab"
+    }
+   ],
+   "starters": [
+    "Before the sofa, I need a desk. My classes start Monday.",
+    "Okay, let’s be practical. What do we need first?"
+   ],
+   "twistCard": "When your roommate wants to order the sofa, read the delivery rule: only one big item per week.",
+   "bank": [
+    "I need a place to study.",
+    "My classes start on Monday.",
+    "A desk and a chair.",
+    "We also need curtains.",
+    "Do we have pots and plates?",
+    "It’s pricey.",
+    "Is it worth it?",
+    "This one is flat-pack.",
+    "We can put it together.",
+    "In the meantime, I’ll use the counter.",
+    "We’ll take it home in a cab.",
+    "Okay, let’s order the sofa."
+   ],
+   "replies": [
+    {
+     "re": "list|need",
+     "say": [
+      "A desk and a chair. I need a place to study.",
+      "Curtains too, the neighbors can see everything."
+     ]
+    },
+    {
+     "re": "couch|sofa|back",
+     "say": [
+      "The sofa is nice, but it’s pricey. Is it worth it?",
+      "I understand your back, but my classes start Monday."
+     ]
+    },
+    {
+     "re": "steal|sale|bang",
+     "say": [
+      "Okay, four hundred is a good price.",
+      "Fine, it’s a real sale."
+     ]
+    },
+    {
+     "re": "one|only|limit",
+     "say": [
+      "Only one? Then let’s think.",
+      "One delivery… okay, what can we carry?"
+     ]
+    },
+    {
+     "re": "desk|work|study",
+     "say": [
+      "This desk is flat-pack. We can put it together ourselves.",
+      "A folding desk fits in a taxi."
+     ]
+    },
+    {
+     "re": "carry|taxi|cab",
+     "say": [
+      "We’ll take it home in a cab. The sofa gets the delivery.",
+      "The box is small, the driver can help."
+     ]
+    },
+    {
+     "re": "counter|kitchen",
+     "say": [
+      "In the meantime, I’ll use the kitchen counter.",
+      "Just for two days, it’s fine."
+     ]
+    },
+    {
+     "re": "lamp|rug",
+     "say": [
+      "The lamp fits in the cab too.",
+      "Let’s skip the rug for now."
+     ]
+    },
+    {
+     "re": "deal|order|okay",
+     "say": [
+      "Okay, let’s order the sofa.",
+      "Deal. Sofa delivered, desk in the cab."
+     ]
+    },
+    {
+     "re": "plates|pots|kitchen",
+     "say": [
+      "We also need plates. We have two.",
+      "Pots and plates, next weekend."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "We need so many things. Let’s make a list. A comfy couch, a coffee table, a lamp and a rug."
+  },
+  {
+   "r": 1,
+   "t": "Okay, let’s be practical. Add a desk and a chair. My classes start on Monday, and I need a place to study."
+  },
+  {
+   "r": 0,
+   "t": "I understand, but my back is killing me from sitting on the floor. A sofa is a must-have."
+  },
+  {
+   "r": 1,
+   "t": "The sofa is nice, but it’s pricey. Is it worth it? How much is the gray one?"
+  },
+  {
+   "r": 0,
+   "t": "Four hundred, down from seven hundred. It’s a steal. Great bang for the buck."
+  },
+  {
+   "r": 1,
+   "t": "Okay, that’s a real sale. Let’s order the sofa and the desk together, then."
+  },
+  {
+   "r": 0,
+   "t": "Wait, read this. The delivery company says they only bring one big item this week. One!",
+   "twist": true
+  },
+  {
+   "r": 1,
+   "t": "Only one? Hmm. Then let’s think about what we can carry ourselves."
+  },
+  {
+   "r": 0,
+   "t": "The sofa can’t go in a taxi, that’s for sure. Can you make do without a desk for a week?"
+  },
+  {
+   "r": 1,
+   "t": "Look, this desk is flat-pack. It comes in a box, and we can put it together ourselves."
+  },
+  {
+   "r": 0,
+   "t": "Perfect. And we’ll take it home in a cab, the box isn’t too big."
+  },
+  {
+   "r": 1,
+   "t": "Yes, we’ll take it home in a cab today, and the sofa gets the delivery. In the meantime, I study at the counter."
+  },
+  {
+   "r": 0,
+   "t": "Just for two days. And the lamp fits in the cab too. The rug can wait."
+  },
+  {
+   "r": 1,
+   "t": "Agreed. We also need plates and curtains, but that’s for next weekend."
+  },
+  {
+   "r": 0,
+   "t": "Great. So the sofa first, delivered on Thursday, and your desk tonight in a cab."
+  },
+  {
+   "r": 1,
+   "t": "Okay, let’s order the sofa before the sale ends. I’ll build the desk tonight."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Describing Your Home",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A video call set up on a laptop in a bright living room. One person gives an old friend from school a live tour of their new apartment.",
+ "twist": "in the middle of the tour, the friend notices a huge water stain on the ceiling nobody had seen",
+ "roles": [
+  {
+   "name": "Proud New Tenant",
+   "pose": "stand",
+   "goal": "You want to show off your new apartment because you worked hard to afford it. You win if you describe your home well and handle the stain calmly.",
+   "objectives": [
+    {
+     "text": "Describe the size and layout",
+     "re": "square|big|small|open|layout|two bedrooms|floor"
+    },
+    {
+     "text": "Describe your favorite part",
+     "re": "favorite|love|best part|my spot"
+    },
+    {
+     "text": "Describe the light and view",
+     "re": "view|light|window|balcony|sunset"
+    },
+    {
+     "text": "Notice the ceiling problem",
+     "re": "stain|ceiling|leak|water|brown"
+    },
+    {
+     "text": "Say what you will do about it",
+     "re": "landlord|call|photo|tomorrow|fix"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "it’s an open-plan space",
+     "re": "open-plan|open plan"
+    },
+    {
+     "label": "on the top floor",
+     "re": "top floor"
+    },
+    {
+     "label": "my favorite spot",
+     "re": "favorite spot"
+    },
+    {
+     "label": "it faces west",
+     "re": "faces west"
+    },
+    {
+     "label": "I worked hard for this place",
+     "re": "worked hard"
+    },
+    {
+     "label": "homey",
+     "re": "homey"
+    },
+    {
+     "label": "where did that come from?",
+     "re": "where did that come from"
+    },
+    {
+     "label": "I’ll get it sorted",
+     "re": "get it sorted"
+    }
+   ],
+   "starters": [
+    "Can you see me? Okay, welcome to my new place!",
+    "Hi! I promised you a tour, so here we go."
+   ],
+   "bank": [
+    "Welcome to my new place.",
+    "It’s an open-plan space.",
+    "We’re on the top floor.",
+    "The kitchen and living room are together.",
+    "This is my favorite spot.",
+    "The balcony faces west.",
+    "It’s sun-drenched in the afternoon.",
+    "It feels homey already.",
+    "Wait, what are you looking at?",
+    "Where did that come from?",
+    "I’ll send a photo to the landlord.",
+    "I’ll get it sorted this week."
+   ],
+   "replies": [
+    {
+     "re": "hi|see you|hello",
+     "say": [
+      "Can you see me? Okay, welcome to my new place!",
+      "Hi! Let me turn the camera around."
+     ]
+    },
+    {
+     "re": "big|size|how many",
+     "say": [
+      "Two bedrooms and one bathroom. It’s an open-plan space.",
+      "It’s not huge, but it’s all mine."
+     ]
+    },
+    {
+     "re": "floor|elevator|stairs",
+     "say": [
+      "We’re on the top floor. No elevator, so I get exercise.",
+      "Five floors of stairs, every day."
+     ]
+    },
+    {
+     "re": "kitchen|cook",
+     "say": [
+      "The kitchen and living room are together.",
+      "I cook while I watch TV."
+     ]
+    },
+    {
+     "re": "favorite|best part",
+     "say": [
+      "This is my favorite spot, by the window.",
+      "The balcony is the best part."
+     ]
+    },
+    {
+     "re": "view|light|sunset",
+     "say": [
+      "The balcony faces west, so I see the sunset.",
+      "It’s sun-drenched in the afternoon."
+     ]
+    },
+    {
+     "re": "cozy|nice|beautiful",
+     "say": [
+      "Thanks! It feels homey already.",
+      "I worked hard for this place."
+     ]
+    },
+    {
+     "re": "stain|ceiling|up there",
+     "say": [
+      "Wait, what? Where did that come from?",
+      "Oh no, it’s a big brown stain."
+     ]
+    },
+    {
+     "re": "leak|upstairs|roof",
+     "say": [
+      "The roof must be leaking. It rained last night.",
+      "There’s no apartment above me, so it’s the roof."
+     ]
+    },
+    {
+     "re": "landlord|fix|call",
+     "say": [
+      "I’ll send a photo to the landlord and get it sorted.",
+      "I’ll call him first thing tomorrow."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Curious Old Friend",
+   "pose": "sit",
+   "goal": "You want to see everything because you’re thinking of moving to the same city. You win if you get a clear picture of the place and help spot the problem.",
+   "objectives": [
+    {
+     "text": "Ask to see the place",
+     "re": "show me|let me see|turn the camera|tour"
+    },
+    {
+     "text": "Ask about specific things",
+     "re": "how much|how many|is there|does it have"
+    },
+    {
+     "text": "Give compliments",
+     "re": "love it|beautiful|so nice|jealous|gorgeous"
+    },
+    {
+     "text": "Point out the stain",
+     "re": "stain|ceiling|look up|above you"
+    },
+    {
+     "text": "Give advice",
+     "re": "photo|before it gets|landlord|in writing|today"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "give me the grand tour",
+     "re": "grand tour"
+    },
+    {
+     "label": "I’m so jealous",
+     "re": "jealous"
+    },
+    {
+     "label": "how much do you pay?",
+     "re": "how much do you pay"
+    },
+    {
+     "label": "that’s gorgeous",
+     "re": "gorgeous"
+    },
+    {
+     "label": "hold on, go back",
+     "re": "go back"
+    },
+    {
+     "label": "look up",
+     "re": "look up"
+    },
+    {
+     "label": "take a picture of it",
+     "re": "picture of it"
+    },
+    {
+     "label": "get it in writing",
+     "re": "in writing"
+    }
+   ],
+   "starters": [
+    "Hi! Give me the grand tour, I want to see everything.",
+    "Look at you, a new apartment! Show me."
+   ],
+   "twistCard": "While your friend is showing the living room, see a big brown water stain on the ceiling behind them.",
+   "bank": [
+    "Give me the grand tour.",
+    "How many bedrooms?",
+    "Is there a washing machine?",
+    "How much do you pay?",
+    "That’s gorgeous.",
+    "I’m so jealous.",
+    "Hold on, go back.",
+    "Look up at the ceiling.",
+    "Is that a stain?",
+    "Take a picture of it.",
+    "Get it in writing.",
+    "Tell the landlord today."
+   ],
+   "replies": [
+    {
+     "re": "welcome|new place",
+     "say": [
+      "Give me the grand tour, I want to see everything.",
+      "It looks bright already!"
+     ]
+    },
+    {
+     "re": "open-plan|together|kitchen",
+     "say": [
+      "I love open kitchens. Is there a washing machine?",
+      "How many bedrooms?"
+     ]
+    },
+    {
+     "re": "top floor|stairs",
+     "say": [
+      "Great view, but those stairs!",
+      "Top floor? You’ll be so fit."
+     ]
+    },
+    {
+     "re": "favorite|window|balcony",
+     "say": [
+      "That’s gorgeous. I’m so jealous.",
+      "Show me the view from the balcony."
+     ]
+    },
+    {
+     "re": "rent|pay|price",
+     "say": [
+      "How much do you pay, if you don’t mind me asking?",
+      "That’s cheaper than I expected."
+     ]
+    },
+    {
+     "re": "homey|worked hard",
+     "say": [
+      "You deserve it.",
+      "It really looks like you."
+     ]
+    },
+    {
+     "re": "camera|turn|living room",
+     "say": [
+      "Hold on, go back. Look up at the ceiling.",
+      "Wait, what’s that above the bookshelf?"
+     ]
+    },
+    {
+     "re": "stain|where|brown",
+     "say": [
+      "Is that a stain? It looks like water.",
+      "It’s pretty big. Was it there when you moved in?"
+     ]
+    },
+    {
+     "re": "roof|rain|leak",
+     "say": [
+      "Take a picture of it now, before it gets bigger.",
+      "Put a towel under it tonight."
+     ]
+    },
+    {
+     "re": "landlord|call|sorted",
+     "say": [
+      "Get it in writing, send an email, not just a call.",
+      "Tell the landlord today, not tomorrow."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Can you see me? Okay, welcome to my new place! I promised you a tour, so here we go."
+  },
+  {
+   "r": 1,
+   "t": "Hi! Look at you, a new apartment! Give me the grand tour, I want to see everything."
+  },
+  {
+   "r": 0,
+   "t": "So, it’s an open-plan space. The kitchen and living room are together, and there are two bedrooms."
+  },
+  {
+   "r": 1,
+   "t": "I love open kitchens. How many floors up are you? Is there an elevator?"
+  },
+  {
+   "r": 0,
+   "t": "We’re on the top floor, and there’s no elevator, so I get exercise every day."
+  },
+  {
+   "r": 1,
+   "t": "Ha, you’ll be so fit. How much do you pay, if you don’t mind me asking? I’m thinking of moving there."
+  },
+  {
+   "r": 0,
+   "t": "Eight hundred a month. And this is my favorite spot, by the window. The balcony faces west, so I see the sunset."
+  },
+  {
+   "r": 1,
+   "t": "That’s gorgeous. I’m so jealous. It’s sun-drenched, even on the screen."
+  },
+  {
+   "r": 0,
+   "t": "Thanks! It feels homey already. I worked hard for this place. Okay, now the bookshelf…"
+  },
+  {
+   "r": 1,
+   "t": "Hold on, go back. Look up at the ceiling, above the bookshelf. Is that a stain?",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Wait, what? Where did that come from? Oh no, it’s a big brown stain. It wasn’t there last week."
+  },
+  {
+   "r": 1,
+   "t": "It looks like water. Did it rain last night? Maybe the roof is leaking."
+  },
+  {
+   "r": 0,
+   "t": "It rained a lot. There’s no apartment above me, so it must be the roof."
+  },
+  {
+   "r": 1,
+   "t": "Take a picture of it now, before it gets bigger, and send an email to the landlord. Get it in writing."
+  },
+  {
+   "r": 0,
+   "t": "Good idea, I’ll send a photo to the landlord tonight and get it sorted this week."
+  },
+  {
+   "r": 1,
+   "t": "Perfect. And put a towel on the shelf, just in case. Apart from that, your place is amazing."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Describing Your Neighborhood",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A kitchen window with a view of a busy street with shops. A roommate who has lived in the area for years describes the neighborhood to a new roommate who arrived yesterday.",
+ "twist": "while they talk, they see the corner bakery has a ‘Closing forever’ sign on the door",
+ "roles": [
+  {
+   "name": "Neighborhood Local",
+   "pose": "stand",
+   "goal": "You want your new roommate to love the neighborhood because you convinced them to move here. You win if you describe the area well and turn the bakery news into a plan.",
+   "objectives": [
+    {
+     "text": "Describe where things are",
+     "re": "around the corner|next to|across from|two blocks|near"
+    },
+    {
+     "text": "Recommend a place",
+     "re": "best|you have to try|my favorite|recommend"
+    },
+    {
+     "text": "Talk about transport",
+     "re": "bus|metro|bike|walk|station"
+    },
+    {
+     "text": "React to the bakery sign",
+     "re": "closing|bakery|forever|sign"
+    },
+    {
+     "text": "Suggest a goodbye plan",
+     "re": "last|before it closes|go today|buy"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "it’s a lively area",
+     "re": "lively"
+    },
+    {
+     "label": "around the corner",
+     "re": "around the corner"
+    },
+    {
+     "label": "you have to try",
+     "re": "have to try"
+    },
+    {
+     "label": "it’s within walking distance",
+     "re": "walking distance"
+    },
+    {
+     "label": "a hidden gem",
+     "re": "hidden gem"
+    },
+    {
+     "label": "it’s the heart of the neighborhood",
+     "re": "heart of the neighborhood"
+    },
+    {
+     "label": "end of an era",
+     "re": "end of an era"
+    },
+    {
+     "label": "let’s go while we can",
+     "re": "while we can"
+    }
+   ],
+   "starters": [
+    "Welcome to the neighborhood! Let me tell you everything.",
+    "Look out the window, I’ll show you the area."
+   ],
+   "bank": [
+    "It’s a lively area.",
+    "The supermarket is around the corner.",
+    "The metro is within walking distance.",
+    "You have to try the tacos on Fifth Street.",
+    "The park is two blocks away.",
+    "The library is a hidden gem.",
+    "That bakery is the heart of the neighborhood.",
+    "Wait, what does that sign say?",
+    "Closing forever?",
+    "It’s the end of an era.",
+    "Let’s go while we can.",
+    "I’ll buy their famous bread."
+   ],
+   "replies": [
+    {
+     "re": "area|neighborhood|like",
+     "say": [
+      "It’s a lively area, lots of shops and families.",
+      "Noisy on Fridays, quiet on Sundays."
+     ]
+    },
+    {
+     "re": "supermarket|groceries|shop",
+     "say": [
+      "The supermarket is around the corner, open until ten.",
+      "There’s a market on Saturdays too."
+     ]
+    },
+    {
+     "re": "metro|bus|work",
+     "say": [
+      "The metro is within walking distance, ten minutes.",
+      "The bus to downtown stops right outside."
+     ]
+    },
+    {
+     "re": "food|eat|restaurant",
+     "say": [
+      "You have to try the tacos on Fifth Street.",
+      "The bakery downstairs is the best."
+     ]
+    },
+    {
+     "re": "park|run|gym",
+     "say": [
+      "The park is two blocks away, great for running.",
+      "The gym is next to the bank."
+     ]
+    },
+    {
+     "re": "quiet|study|library",
+     "say": [
+      "The library is a hidden gem, very quiet.",
+      "There’s a café with good Wi-Fi too."
+     ]
+    },
+    {
+     "re": "bakery|bread",
+     "say": [
+      "That bakery is the heart of the neighborhood.",
+      "Their bread is famous."
+     ]
+    },
+    {
+     "re": "sign|closing|forever",
+     "say": [
+      "Closing forever? No way. It’s the end of an era.",
+      "Mr. Ortiz is retiring, I think."
+     ]
+    },
+    {
+     "re": "today|go|last",
+     "say": [
+      "Let’s go while we can, right now.",
+      "I’ll buy their famous bread for you."
+     ]
+    },
+    {
+     "re": "safe|night",
+     "say": [
+      "It’s pretty safe, but take the main street at night.",
+      "I walk home at night without problems."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "New Roommate",
+   "pose": "stand",
+   "goal": "You want to know where everything is because you start a new job on Monday and don’t know the city. You win if you learn the key places and how to get to work.",
+   "objectives": [
+    {
+     "text": "Ask what the area is like",
+     "re": "what.?s the area like|is it safe|is it noisy|what.?s it like"
+    },
+    {
+     "text": "Ask where to buy things",
+     "re": "where can i|is there a|supermarket|pharmacy"
+    },
+    {
+     "text": "Ask how to get to work",
+     "re": "get to work|metro|bus|how long|downtown"
+    },
+    {
+     "text": "Notice the sign",
+     "re": "sign|look|what does|door"
+    },
+    {
+     "text": "Agree to the plan",
+     "re": "let.?s go|sure|i.?m in|count me in"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I’m still finding my feet",
+     "re": "finding my feet"
+    },
+    {
+     "label": "what’s it like at night?",
+     "re": "at night"
+    },
+    {
+     "label": "is there a pharmacy nearby?",
+     "re": "pharmacy nearby"
+    },
+    {
+     "label": "how do I get downtown?",
+     "re": "get downtown"
+    },
+    {
+     "label": "my new job",
+     "re": "new job"
+    },
+    {
+     "label": "it sounds amazing",
+     "re": "sounds amazing"
+    },
+    {
+     "label": "what a shame",
+     "re": "what a shame"
+    },
+    {
+     "label": "I’m dying to try it",
+     "re": "dying to try"
+    }
+   ],
+   "starters": [
+    "Thanks, I’m still finding my feet here.",
+    "So, what’s the area like?"
+   ],
+   "twistCard": "While your roommate is talking about the bakery, read the sign on its door: ‘Closing forever this Sunday’.",
+   "bank": [
+    "I’m still finding my feet.",
+    "What’s the area like?",
+    "What’s it like at night?",
+    "Is there a pharmacy nearby?",
+    "How do I get downtown?",
+    "I start my new job on Monday.",
+    "It sounds amazing.",
+    "Look at that sign on the door.",
+    "What a shame.",
+    "I’m dying to try it.",
+    "Let’s go now.",
+    "I’ll pay for the bread."
+   ],
+   "replies": [
+    {
+     "re": "welcome|tell you|window",
+     "say": [
+      "Thanks, I’m still finding my feet here. What’s the area like?",
+      "Show me everything."
+     ]
+    },
+    {
+     "re": "lively|shops|families",
+     "say": [
+      "What’s it like at night? Is it safe?",
+      "Is it noisy on weekends?"
+     ]
+    },
+    {
+     "re": "supermarket|market",
+     "say": [
+      "Great. Is there a pharmacy nearby?",
+      "Open until ten? Perfect."
+     ]
+    },
+    {
+     "re": "metro|bus|walking",
+     "say": [
+      "How do I get downtown? I start my new job on Monday.",
+      "Ten minutes to the metro, that’s easy."
+     ]
+    },
+    {
+     "re": "tacos|food|try",
+     "say": [
+      "It sounds amazing. I’m dying to try it.",
+      "Tacos tonight, then."
+     ]
+    },
+    {
+     "re": "park|library|café",
+     "say": [
+      "The library sounds perfect for weekends.",
+      "I’ll go running in the park."
+     ]
+    },
+    {
+     "re": "bakery|heart|famous",
+     "say": [
+      "Look at that sign on the door. What does it say?",
+      "Wait, is that bakery open?"
+     ]
+    },
+    {
+     "re": "closing|forever|era",
+     "say": [
+      "What a shame. I never even tried it.",
+      "Why is it closing?"
+     ]
+    },
+    {
+     "re": "go|today|while",
+     "say": [
+      "Let’s go now. I’m dying to try it.",
+      "Count me in."
+     ]
+    },
+    {
+     "re": "safe|main street",
+     "say": [
+      "Good to know. I’ll take the main street.",
+      "Thanks, that helps."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Welcome to the neighborhood! Look out the window, I’ll show you the area."
+  },
+  {
+   "r": 1,
+   "t": "Thanks, I’m still finding my feet here. So, what’s the area like?"
+  },
+  {
+   "r": 0,
+   "t": "It’s a lively area, lots of shops and families. The supermarket is around the corner, open until ten."
+  },
+  {
+   "r": 1,
+   "t": "Great. Is there a pharmacy nearby? And what’s it like at night, is it safe?"
+  },
+  {
+   "r": 0,
+   "t": "The pharmacy is next to the bank, two blocks away. It’s pretty safe, but take the main street at night."
+  },
+  {
+   "r": 1,
+   "t": "Good to know. How do I get downtown? I start my new job on Monday."
+  },
+  {
+   "r": 0,
+   "t": "The metro is within walking distance, ten minutes. And you have to try the tacos on Fifth Street."
+  },
+  {
+   "r": 1,
+   "t": "It sounds amazing. I’m dying to try them. What else?"
+  },
+  {
+   "r": 0,
+   "t": "The library is a hidden gem, and that bakery downstairs is the heart of the neighborhood. Their bread is famous."
+  },
+  {
+   "r": 1,
+   "t": "Wait, look at that sign on the bakery door. What does it say?",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "‘Closing forever this Sunday’? No way. It’s the end of an era. Mr. Ortiz must be retiring."
+  },
+  {
+   "r": 1,
+   "t": "What a shame. I never even tried it, and I just arrived."
+  },
+  {
+   "r": 0,
+   "t": "Then let’s go while we can, right now. I’ll buy their famous bread for you."
+  },
+  {
+   "r": 1,
+   "t": "Let’s go now, but I’ll pay. It’s my first day, my treat."
+  },
+  {
+   "r": 0,
+   "t": "Deal. And on Sunday, let’s go again to say goodbye to Mr. Ortiz."
+  },
+  {
+   "r": 1,
+   "t": "Good idea. And tonight, tacos on Fifth Street. I want the full neighborhood experience."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Finding a Place to Live",
+ "scene": "apartment",
+ "role": "agent",
+ "seconds": 150,
+ "setting": "A small real estate office with apartment photos on the wall. A nurse who just moved to the city meets an agent to find a place to live.",
+ "twist": "the agent’s best apartment was rented ten minutes ago by another client",
+ "roles": [
+  {
+   "name": "Real Estate Agent",
+   "pose": "sit",
+   "goal": "You want to close a deal today because you have a monthly target. You win if the client agrees to visit at least one apartment this afternoon.",
+   "objectives": [
+    {
+     "text": "Ask about the client’s needs",
+     "re": "budget|how many|what are you looking for|area|move in"
+    },
+    {
+     "text": "Present an apartment",
+     "re": "i have|this one|two bedrooms|it has|located"
+    },
+    {
+     "text": "Explain the bad news",
+     "re": "just rented|gone|someone took|ten minutes ago"
+    },
+    {
+     "text": "Offer alternatives",
+     "re": "another|similar|instead|option"
+    },
+    {
+     "text": "Book a visit",
+     "re": "visit|see it|this afternoon|four|appointment"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "what’s your budget?",
+     "re": "your budget"
+    },
+    {
+     "label": "move-in date",
+     "re": "move-in"
+    },
+    {
+     "label": "it’s close to the hospital",
+     "re": "close to the hospital"
+    },
+    {
+     "label": "utilities included",
+     "re": "utilities (are )?included"
+    },
+    {
+     "label": "I’m afraid it’s gone",
+     "re": "afraid it.?s gone"
+    },
+    {
+     "label": "it just got snapped up",
+     "re": "snapped up"
+    },
+    {
+     "label": "I have something similar",
+     "re": "something similar"
+    },
+    {
+     "label": "shall we book a viewing?",
+     "re": "viewing"
+    }
+   ],
+   "starters": [
+    "Welcome! Please sit down. What are you looking for?",
+    "Hi, nice to meet you. Tell me what you need in a home."
+   ],
+   "bank": [
+    "What’s your budget?",
+    "When is your move-in date?",
+    "How many bedrooms do you need?",
+    "I have a lovely one-bedroom.",
+    "It’s close to the hospital.",
+    "Utilities are included.",
+    "Let me check the system.",
+    "I’m afraid it’s gone.",
+    "It just got snapped up.",
+    "I have something similar.",
+    "It’s a bit farther but bigger.",
+    "Shall we book a viewing?"
+   ],
+   "replies": [
+    {
+     "re": "looking|need|apartment",
+     "say": [
+      "What’s your budget, and when is your move-in date?",
+      "How many bedrooms do you need?"
+     ]
+    },
+    {
+     "re": "budget|hundred|afford",
+     "say": [
+      "Okay, nine hundred. I have a lovely one-bedroom.",
+      "With that budget we have good options."
+     ]
+    },
+    {
+     "re": "hospital|work|nurse",
+     "say": [
+      "It’s close to the hospital, ten minutes on foot.",
+      "Night shifts? Then you need a quiet building."
+     ]
+    },
+    {
+     "re": "quiet|noise|shifts",
+     "say": [
+      "It’s on a quiet street, no bars nearby.",
+      "The walls are thick, it’s a new building."
+     ]
+    },
+    {
+     "re": "bills|utilities|included",
+     "say": [
+      "Utilities are included in the rent.",
+      "Only internet is extra."
+     ]
+    },
+    {
+     "re": "see it|visit|today",
+     "say": [
+      "Let me check the system… I’m afraid it’s gone. It just got snapped up.",
+      "Oh no. Someone rented it ten minutes ago."
+     ]
+    },
+    {
+     "re": "seriously|unlucky|frustrat",
+     "say": [
+      "I’m sorry, that happens a lot in this market.",
+      "I know, it’s frustrating."
+     ]
+    },
+    {
+     "re": "else|other|alternative",
+     "say": [
+      "I have something similar, a bit farther but bigger.",
+      "There’s a studio near the park, cheaper."
+     ]
+    },
+    {
+     "re": "far|bus|minutes",
+     "say": [
+      "Twenty minutes by bus, and the bus stops at the hospital.",
+      "There’s a bike lane all the way."
+     ]
+    },
+    {
+     "re": "okay|book|four",
+     "say": [
+      "Shall we book a viewing at four?",
+      "Great, I’ll meet you there at four."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nurse Looking for a Home",
+   "pose": "sit",
+   "goal": "You want a quiet place near the hospital because you work night shifts and start in two weeks. You win if you find a real option and book a visit that fits your schedule.",
+   "objectives": [
+    {
+     "text": "Explain what you need",
+     "re": "near the hospital|quiet|one bedroom|night shifts|pets"
+    },
+    {
+     "text": "Give your budget",
+     "re": "budget|nine hundred|maximum|up to"
+    },
+    {
+     "text": "Ask about bills and rules",
+     "re": "utilities|bills|pets|deposit|included"
+    },
+    {
+     "text": "React to the bad news",
+     "re": "oh no|seriously|already|just my luck"
+    },
+    {
+     "text": "Agree to a visit time",
+     "re": "four|this afternoon|tomorrow|after my shift"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I work nights",
+     "re": "work nights"
+    },
+    {
+     "label": "my budget is tight",
+     "re": "budget is tight"
+    },
+    {
+     "label": "are pets allowed?",
+     "re": "pets allowed"
+    },
+    {
+     "label": "how much is the deposit?",
+     "re": "deposit"
+    },
+    {
+     "label": "that’s exactly what I need",
+     "re": "exactly what i need"
+    },
+    {
+     "label": "you’re kidding",
+     "re": "you.?re kidding"
+    },
+    {
+     "label": "it’s a jungle out there",
+     "re": "jungle"
+    },
+    {
+     "label": "I can make it at four",
+     "re": "make it at four"
+    }
+   ],
+   "starters": [
+    "Hi, thanks. I’m a nurse, I just moved here, and I need a place fast.",
+    "Hi! I need something near the city hospital, please."
+   ],
+   "twistCard": "When the client says this apartment is exactly what they need, check the system and see it was rented ten minutes ago.",
+   "bank": [
+    "I work nights.",
+    "I need a quiet place.",
+    "Near the city hospital, if possible.",
+    "My budget is tight.",
+    "Up to nine hundred a month.",
+    "Are pets allowed?",
+    "I have a small cat.",
+    "How much is the deposit?",
+    "That’s exactly what I need.",
+    "You’re kidding me, right?",
+    "It’s a jungle out there.",
+    "I can make it at four."
+   ],
+   "replies": [
+    {
+     "re": "looking|need|tell me",
+     "say": [
+      "I’m a nurse, I work nights. I need a quiet place near the hospital.",
+      "One bedroom is enough."
+     ]
+    },
+    {
+     "re": "budget|move-in",
+     "say": [
+      "My budget is tight, up to nine hundred a month. I move in two weeks.",
+      "Nine hundred, maximum."
+     ]
+    },
+    {
+     "re": "one-bedroom|lovely|close",
+     "say": [
+      "That’s exactly what I need! Are pets allowed?",
+      "Close to the hospital? Perfect."
+     ]
+    },
+    {
+     "re": "quiet|street|walls",
+     "say": [
+      "Great, I sleep during the day.",
+      "Quiet is the most important thing for me."
+     ]
+    },
+    {
+     "re": "utilities|internet",
+     "say": [
+      "How much is the deposit?",
+      "Utilities included? Even better."
+     ]
+    },
+    {
+     "re": "gone|snapped|rented",
+     "say": [
+      "You’re kidding. Ten minutes ago?",
+      "Just my luck. It’s a jungle out there."
+     ]
+    },
+    {
+     "re": "sorry|market|happens",
+     "say": [
+      "Okay, it’s not your fault.",
+      "What else do you have?"
+     ]
+    },
+    {
+     "re": "similar|farther|bigger",
+     "say": [
+      "How far from the hospital?",
+      "Bigger is good. Does it allow pets?"
+     ]
+    },
+    {
+     "re": "bus|bike|twenty",
+     "say": [
+      "Twenty minutes is fine. I can bike.",
+      "The bus is okay after a night shift."
+     ]
+    },
+    {
+     "re": "viewing|four|meet",
+     "say": [
+      "I can make it at four.",
+      "Four is perfect, I wake up at two."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Welcome! Please sit down. What are you looking for?"
+  },
+  {
+   "r": 1,
+   "t": "Hi, thanks. I’m a nurse, I just moved here, and I need a quiet place near the city hospital. I work nights."
+  },
+  {
+   "r": 0,
+   "t": "Okay. What’s your budget, and when is your move-in date?"
+  },
+  {
+   "r": 1,
+   "t": "My budget is tight, up to nine hundred a month. I start at the hospital in two weeks."
+  },
+  {
+   "r": 0,
+   "t": "With that budget, I have a lovely one-bedroom. It’s close to the hospital, ten minutes on foot, and utilities are included."
+  },
+  {
+   "r": 1,
+   "t": "That’s exactly what I need! Are pets allowed? I have a small cat. And how much is the deposit?"
+  },
+  {
+   "r": 0,
+   "t": "Cats are fine, and the deposit is one month. Let me check the system to book a visit…"
+  },
+  {
+   "r": 1,
+   "t": "Great, can we see it today?",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Oh no. I’m afraid it’s gone. Someone rented it ten minutes ago. It just got snapped up."
+  },
+  {
+   "r": 1,
+   "t": "You’re kidding. Ten minutes ago? Just my luck. It’s a jungle out there."
+  },
+  {
+   "r": 0,
+   "t": "I know, it’s frustrating, and I’m sorry. But I have something similar, a bit farther but bigger, and pets are allowed."
+  },
+  {
+   "r": 1,
+   "t": "How far from the hospital? After a night shift, I don’t want a long trip."
+  },
+  {
+   "r": 0,
+   "t": "Twenty minutes by bus, and the bus stops right at the hospital. It’s on a quiet street, no bars nearby."
+  },
+  {
+   "r": 1,
+   "t": "Twenty minutes is fine, I can also bike. Is it still available? I don’t want to lose another one."
+  },
+  {
+   "r": 0,
+   "t": "It’s available right now. Shall we book a viewing at four? I’ll put your name on it."
+  },
+  {
+   "r": 1,
+   "t": "I can make it at four. I wake up at two, so that’s perfect. Thank you."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Renting an Apartment",
+ "scene": "apartment",
+ "role": "agent",
+ "seconds": 150,
+ "setting": "An empty one-bedroom apartment with fresh paint and a big window. An agent shows the apartment to a young graphic designer who wants to rent it.",
+ "twist": "while they talk, the hot water in the bathroom only runs cold, and the agent did not know",
+ "roles": [
+  {
+   "name": "Leasing Agent",
+   "pose": "stand",
+   "goal": "You want the client to sign the lease today because the owner is pressuring you. You win if you are honest about the problem and still get a signature with a fair condition.",
+   "objectives": [
+    {
+     "text": "Show the main features",
+     "re": "window|kitchen|closet|freshly painted|new floor"
+    },
+    {
+     "text": "Explain the rent and terms",
+     "re": "rent|a month|lease|deposit|twelve months"
+    },
+    {
+     "text": "Answer the client’s questions",
+     "re": "yes, it|no, it|it does|it doesn.?t|included"
+    },
+    {
+     "text": "Deal with the cold water",
+     "re": "boiler|plumber|fix it|before you move"
+    },
+    {
+     "text": "Ask for a decision",
+     "re": "sign|decision|are you ready|today"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "freshly painted",
+     "re": "freshly painted"
+    },
+    {
+     "label": "plenty of storage",
+     "re": "plenty of storage"
+    },
+    {
+     "label": "a twelve-month lease",
+     "re": "twelve-month|twelve month"
+    },
+    {
+     "label": "first month and deposit",
+     "re": "first month"
+    },
+    {
+     "label": "that’s news to me",
+     "re": "news to me"
+    },
+    {
+     "label": "I’ll have it fixed",
+     "re": "have it fixed"
+    },
+    {
+     "label": "put it in the contract",
+     "re": "in the contract"
+    },
+    {
+     "label": "ready to sign",
+     "re": "ready to sign"
+    }
+   ],
+   "starters": [
+    "Here it is. Freshly painted, new floors, and look at this window.",
+    "Welcome! Come in, the light is beautiful at this time."
+   ],
+   "bank": [
+    "It’s freshly painted.",
+    "There’s plenty of storage.",
+    "The floors are new.",
+    "The rent is one thousand a month.",
+    "It’s a twelve-month lease.",
+    "You pay the first month and the deposit.",
+    "Water is included.",
+    "Hmm, that’s news to me.",
+    "The boiler must be off.",
+    "I’ll have it fixed before you move in.",
+    "We’ll put it in the contract.",
+    "Are you ready to sign?"
+   ],
+   "replies": [
+    {
+     "re": "nice|light|window",
+     "say": [
+      "It’s freshly painted, and the floors are new.",
+      "The window faces the park."
+     ]
+    },
+    {
+     "re": "storage|closet|space",
+     "say": [
+      "There’s plenty of storage, two closets.",
+      "The kitchen cabinets are big too."
+     ]
+    },
+    {
+     "re": "rent|how much|price",
+     "say": [
+      "The rent is one thousand a month, on a twelve-month lease.",
+      "You pay the first month and the deposit to sign."
+     ]
+    },
+    {
+     "re": "bills|water|internet",
+     "say": [
+      "Water is included, electricity is not.",
+      "Internet is your choice."
+     ]
+    },
+    {
+     "re": "cold|hot water|shower",
+     "say": [
+      "Hmm, that’s news to me. Let me try.",
+      "The boiler must be off. Or broken."
+     ]
+    },
+    {
+     "re": "fix|plumber|boiler",
+     "say": [
+      "I’ll have it fixed before you move in.",
+      "The plumber can come on Thursday."
+     ]
+    },
+    {
+     "re": "contract|writing|guarantee",
+     "say": [
+      "We’ll put it in the contract.",
+      "If it’s not fixed, you don’t pay the first week."
+     ]
+    },
+    {
+     "re": "discount|lower",
+     "say": [
+      "I can’t lower the rent, but I can add the first week free.",
+      "I’ll ask the owner for a discount."
+     ]
+    },
+    {
+     "re": "sign|decide|think",
+     "say": [
+      "Are you ready to sign?",
+      "Take a minute, there’s no rush."
+     ]
+    },
+    {
+     "re": "deal|yes|okay",
+     "say": [
+      "Great, here’s the pen.",
+      "Welcome to your new home."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Graphic Designer",
+   "pose": "stand",
+   "goal": "You want this apartment because the light is perfect for your work, but you need it to be in good condition. You win if the hot water problem is guaranteed in writing before you sign.",
+   "objectives": [
+    {
+     "text": "Comment on the apartment",
+     "re": "light|perfect|beautiful|small|love"
+    },
+    {
+     "text": "Ask about money",
+     "re": "how much|deposit|bills|included|lease"
+    },
+    {
+     "text": "Test something in the apartment",
+     "re": "let me try|turn on|check the|shower|tap"
+    },
+    {
+     "text": "Report the problem",
+     "re": "cold|no hot water|freezing|doesn.?t work"
+    },
+    {
+     "text": "Ask for a written guarantee",
+     "re": "in writing|in the contract|guarantee|before i move"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "the light is perfect for my work",
+     "re": "light is perfect"
+    },
+    {
+     "label": "do you mind if I check?",
+     "re": "mind if i check"
+    },
+    {
+     "label": "it’s ice cold",
+     "re": "ice cold"
+    },
+    {
+     "label": "that’s a deal-breaker",
+     "re": "deal-breaker|deal breaker"
+    },
+    {
+     "label": "I need it in writing",
+     "re": "need it in writing"
+    },
+    {
+     "label": "fair enough",
+     "re": "fair enough"
+    },
+    {
+     "label": "where do I sign?",
+     "re": "where do i sign"
+    },
+    {
+     "label": "I’m sold",
+     "re": "i.?m sold"
+    }
+   ],
+   "starters": [
+    "Wow, the light is perfect for my work.",
+    "Hi! Thanks for showing me the place."
+   ],
+   "twistCard": "When the agent asks if you’re ready to sign, turn on the shower and say the water is completely cold.",
+   "bank": [
+    "The light is perfect for my work.",
+    "I’m a graphic designer.",
+    "What about the deposit?",
+    "Are the bills included?",
+    "Do you mind if I check the shower?",
+    "It’s ice cold.",
+    "There’s no hot water.",
+    "That’s a deal-breaker for me.",
+    "I need it in writing.",
+    "Fair enough.",
+    "Where do I sign?",
+    "I’m sold."
+   ],
+   "replies": [
+    {
+     "re": "window|painted|floors",
+     "say": [
+      "Wow, the light is perfect for my work. I’m a graphic designer.",
+      "I love the floors."
+     ]
+    },
+    {
+     "re": "storage|closets",
+     "say": [
+      "Good, I have a lot of paper and art supplies.",
+      "Two closets is great."
+     ]
+    },
+    {
+     "re": "rent|thousand|lease",
+     "say": [
+      "How much is the deposit?",
+      "Twelve months is okay."
+     ]
+    },
+    {
+     "re": "first month|deposit",
+     "say": [
+      "So two thousand to sign. Okay.",
+      "Can I pay the deposit in two parts?"
+     ]
+    },
+    {
+     "re": "water|electricity|included",
+     "say": [
+      "Do you mind if I check the shower and the kitchen tap?",
+      "Let me turn on the hot water."
+     ]
+    },
+    {
+     "re": "try|news|boiler",
+     "say": [
+      "It’s ice cold. There’s no hot water at all.",
+      "Still cold after two minutes."
+     ]
+    },
+    {
+     "re": "fixed|thursday|plumber",
+     "say": [
+      "I need it in writing. That’s a deal-breaker for me otherwise.",
+      "Before I move in, please."
+     ]
+    },
+    {
+     "re": "contract|first week",
+     "say": [
+      "Fair enough. That works for me.",
+      "In the contract, with a date."
+     ]
+    },
+    {
+     "re": "ready|sign",
+     "say": [
+      "Where do I sign? I’m sold.",
+      "Let me read the contract first."
+     ]
+    },
+    {
+     "re": "welcome|pen|home",
+     "say": [
+      "Thank you! I’ll move in on the first.",
+      "I can’t wait to set up my desk by the window."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Here it is. Freshly painted, new floors, and look at this window."
+  },
+  {
+   "r": 1,
+   "t": "Wow, the light is perfect for my work. I’m a graphic designer, I work from home."
+  },
+  {
+   "r": 0,
+   "t": "Then you’ll love it. There’s plenty of storage too, two closets and big kitchen cabinets."
+  },
+  {
+   "r": 1,
+   "t": "Good, I have a lot of art supplies. How much is the rent, and how much is the deposit?"
+  },
+  {
+   "r": 0,
+   "t": "The rent is one thousand a month, on a twelve-month lease. You pay the first month and the deposit to sign. Water is included."
+  },
+  {
+   "r": 1,
+   "t": "So two thousand to sign. Okay. Do you mind if I check the shower and the kitchen tap before I decide?"
+  },
+  {
+   "r": 0,
+   "t": "Of course, go ahead. So, are you ready to sign today?"
+  },
+  {
+   "r": 1,
+   "t": "Hold on. It’s ice cold. I’ve had the hot water on for two minutes. There’s no hot water at all.",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Hmm, that’s news to me. Let me try… you’re right. The boiler must be off, or broken."
+  },
+  {
+   "r": 1,
+   "t": "I really love this apartment, but no hot water is a deal-breaker for me."
+  },
+  {
+   "r": 0,
+   "t": "I understand. I’ll have it fixed before you move in. The plumber can come on Thursday."
+  },
+  {
+   "r": 1,
+   "t": "I need it in writing, please. If it’s not fixed, I don’t want to pay for a cold shower."
+  },
+  {
+   "r": 0,
+   "t": "Fair point. We’ll put it in the contract: if it’s not fixed by the first, your first week is free."
+  },
+  {
+   "r": 1,
+   "t": "Fair enough. That works for me. With that in the contract, I’m sold."
+  },
+  {
+   "r": 0,
+   "t": "Great. Here’s the contract with the new line. Take your time to read it."
+  },
+  {
+   "r": 1,
+   "t": "Okay, it’s all there. Where do I sign? I can’t wait to set up my desk by this window."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Buying a House",
+ "scene": "apartment",
+ "role": "agent",
+ "seconds": 150,
+ "setting": "The living room of a small family house for sale, with a garden outside. An agent shows the house to a couple’s representative, a first-time buyer with a mortgage pre-approval.",
+ "twist": "the agent gets a call: another buyer just made an offer above the asking price",
+ "roles": [
+  {
+   "name": "Sales Agent",
+   "pose": "stand",
+   "goal": "You want to sell the house this week because the owners are moving abroad. You win if the buyer makes a serious offer today.",
+   "objectives": [
+    {
+     "text": "Present the house",
+     "re": "three bedrooms|garden|garage|built in|renovated"
+    },
+    {
+     "text": "Give the price",
+     "re": "asking price|thousand|price is|negotiable"
+    },
+    {
+     "text": "Answer questions about condition",
+     "re": "roof|pipes|new|old|inspection"
+    },
+    {
+     "text": "Share the news about the other offer",
+     "re": "another offer|other buyer|above asking|just called"
+    },
+    {
+     "text": "Ask for an offer",
+     "re": "make an offer|your offer|how much would you|today"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "it’s move-in ready",
+     "re": "move-in ready"
+    },
+    {
+     "label": "the asking price",
+     "re": "asking price"
+    },
+    {
+     "label": "there’s some wiggle room",
+     "re": "wiggle room"
+    },
+    {
+     "label": "the roof is new",
+     "re": "roof is new"
+    },
+    {
+     "label": "you can get an inspection",
+     "re": "inspection"
+    },
+    {
+     "label": "we just got another offer",
+     "re": "another offer"
+    },
+    {
+     "label": "above asking",
+     "re": "above asking"
+    },
+    {
+     "label": "make your best offer",
+     "re": "best offer"
+    }
+   ],
+   "starters": [
+    "Welcome! This house is move-in ready.",
+    "Come in, let me show you the garden first."
+   ],
+   "bank": [
+    "It’s move-in ready.",
+    "Three bedrooms and a garage.",
+    "The roof is new.",
+    "The kitchen was renovated last year.",
+    "The asking price is two hundred thousand.",
+    "There’s some wiggle room.",
+    "You can get an inspection.",
+    "Excuse me, I need to take this call.",
+    "We just got another offer.",
+    "It’s above asking.",
+    "Make your best offer today.",
+    "I’ll call the owners right away."
+   ],
+   "replies": [
+    {
+     "re": "garden|outside|big",
+     "say": [
+      "The garden is big enough for kids and a dog.",
+      "There’s a lemon tree in the back."
+     ]
+    },
+    {
+     "re": "bedrooms|rooms|space",
+     "say": [
+      "Three bedrooms and a garage.",
+      "The master bedroom has its own bathroom."
+     ]
+    },
+    {
+     "re": "price|cost|how much",
+     "say": [
+      "The asking price is two hundred thousand.",
+      "There’s some wiggle room."
+     ]
+    },
+    {
+     "re": "roof|condition|old",
+     "say": [
+      "The roof is new, from two years ago.",
+      "The kitchen was renovated last year."
+     ]
+    },
+    {
+     "re": "pipes|inspection|problems",
+     "say": [
+      "You can get an inspection before you sign.",
+      "The pipes are original, but they work well."
+     ]
+    },
+    {
+     "re": "think|wife|husband|partner",
+     "say": [
+      "Take a few minutes, but houses move fast here.",
+      "Call them now if you want."
+     ]
+    },
+    {
+     "re": "call|phone|news",
+     "say": [
+      "We just got another offer. It’s above asking.",
+      "The other buyer offered two hundred and five."
+     ]
+    },
+    {
+     "re": "pressure|trick|really",
+     "say": [
+      "I promise it’s true, I can show you the email.",
+      "I don’t want you to lose it."
+     ]
+    },
+    {
+     "re": "offer|two hundred|ten",
+     "say": [
+      "Make your best offer today and I’ll present it.",
+      "Two hundred and ten? I’ll call the owners right away."
+     ]
+    },
+    {
+     "re": "inspection|condition",
+     "say": [
+      "Your offer can include an inspection condition.",
+      "That’s normal, the owners will accept it."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "First-Time Buyer",
+   "pose": "stand",
+   "goal": "You want a family house but you can’t pay more than two hundred and ten thousand. You win if you make an offer within your limit that protects you with an inspection.",
+   "objectives": [
+    {
+     "text": "Say what your family needs",
+     "re": "kids|school|garden|bedrooms|dog"
+    },
+    {
+     "text": "Ask about the condition",
+     "re": "roof|pipes|how old|damp|problems"
+    },
+    {
+     "text": "Talk about your budget",
+     "re": "pre-approved|mortgage|budget|limit|maximum"
+    },
+    {
+     "text": "React to the competition",
+     "re": "another offer|seriously|pressure|competition"
+    },
+    {
+     "text": "Make an offer with a condition",
+     "re": "i offer|my offer|two hundred and|subject to|inspection"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "we’re first-time buyers",
+     "re": "first-time buyers"
+    },
+    {
+     "label": "room to grow",
+     "re": "room to grow"
+    },
+    {
+     "label": "I’m pre-approved",
+     "re": "pre-approved"
+    },
+    {
+     "label": "is there any damp?",
+     "re": "damp"
+    },
+    {
+     "label": "that’s my ceiling",
+     "re": "my ceiling"
+    },
+    {
+     "label": "I don’t like being rushed",
+     "re": "being rushed"
+    },
+    {
+     "label": "subject to inspection",
+     "re": "subject to inspection"
+    },
+    {
+     "label": "fingers crossed for us",
+     "re": "crossed for us"
+    }
+   ],
+   "starters": [
+    "Hi! We’re first-time buyers, so please explain everything.",
+    "It’s beautiful from the street. Can I see the garden?"
+   ],
+   "twistCard": "While the buyer thinks about the price, receive a call and tell them another buyer offered above the asking price.",
+   "bank": [
+    "We’re first-time buyers.",
+    "We have two kids and a dog.",
+    "We need room to grow.",
+    "How old is the house?",
+    "Is there any damp?",
+    "I’m pre-approved for a mortgage.",
+    "Two hundred and ten is my ceiling.",
+    "Seriously, another offer?",
+    "I don’t like being rushed.",
+    "My offer is two hundred and eight.",
+    "Subject to inspection.",
+    "Fingers crossed for us."
+   ],
+   "replies": [
+    {
+     "re": "move-in|welcome",
+     "say": [
+      "Hi! We’re first-time buyers, so please explain everything.",
+      "It looks beautiful."
+     ]
+    },
+    {
+     "re": "garden|lemon",
+     "say": [
+      "Perfect for our two kids and the dog.",
+      "We need room to grow."
+     ]
+    },
+    {
+     "re": "bedrooms|garage|bathroom",
+     "say": [
+      "Three bedrooms is exactly what we need.",
+      "Is there a school nearby?"
+     ]
+    },
+    {
+     "re": "roof|renovated|kitchen",
+     "say": [
+      "How old is the house? Is there any damp?",
+      "Nice. What about the pipes?"
+     ]
+    },
+    {
+     "re": "price|wiggle|thousand",
+     "say": [
+      "I’m pre-approved for a mortgage. Two hundred and ten is my ceiling.",
+      "How much wiggle room?"
+     ]
+    },
+    {
+     "re": "another offer|above|other buyer",
+     "say": [
+      "Seriously, another offer? I don’t like being rushed.",
+      "Is that real, or a trick?"
+     ]
+    },
+    {
+     "re": "email|true|promise",
+     "say": [
+      "Okay, I believe you.",
+      "Show me, please."
+     ]
+    },
+    {
+     "re": "best offer|today|offer",
+     "say": [
+      "My offer is two hundred and eight, subject to inspection.",
+      "Two hundred and eight, with an inspection."
+     ]
+    },
+    {
+     "re": "owners|call|present",
+     "say": [
+      "Fingers crossed for us.",
+      "Call me as soon as they answer."
+     ]
+    },
+    {
+     "re": "accept|condition",
+     "say": [
+      "Great, an inspection protects us.",
+      "Then we have a deal, if they say yes."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Welcome! Come in, let me show you the garden first. This house is move-in ready."
+  },
+  {
+   "r": 1,
+   "t": "Hi! We’re first-time buyers, so please explain everything. Oh, the garden is perfect for our two kids and the dog."
+  },
+  {
+   "r": 0,
+   "t": "There’s a lemon tree in the back too. Inside, three bedrooms and a garage, and the master bedroom has its own bathroom."
+  },
+  {
+   "r": 1,
+   "t": "We need room to grow, so that’s great. How old is the house? Is there any damp?"
+  },
+  {
+   "r": 0,
+   "t": "It’s from 1995, no damp. The roof is new, and the kitchen was renovated last year. You can get an inspection, of course."
+  },
+  {
+   "r": 1,
+   "t": "Good. And the price? I’m pre-approved for a mortgage, but two hundred and ten is my ceiling."
+  },
+  {
+   "r": 0,
+   "t": "The asking price is two hundred thousand, and there’s some wiggle room. Excuse me, I need to take this call."
+  },
+  {
+   "r": 1,
+   "t": "Sure, go ahead.",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Sorry. That was the office. We just got another offer. It’s above asking, two hundred and five."
+  },
+  {
+   "r": 1,
+   "t": "Seriously, another offer? Right now? I don’t like being rushed. Is that real?"
+  },
+  {
+   "r": 0,
+   "t": "I promise it’s true, I can show you the email. I don’t want you to lose this house. Make your best offer today."
+  },
+  {
+   "r": 1,
+   "t": "Okay, I believe you. Then my offer is two hundred and eight, subject to inspection."
+  },
+  {
+   "r": 0,
+   "t": "Two hundred and eight with an inspection condition. That’s normal, the owners will probably accept it."
+  },
+  {
+   "r": 1,
+   "t": "It’s still under my limit. And the inspection protects us if there’s a hidden problem."
+  },
+  {
+   "r": 0,
+   "t": "Exactly. I’ll call the owners right away and present it."
+  },
+  {
+   "r": 1,
+   "t": "Fingers crossed for us. Call me as soon as they answer, please."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Looking for a Roommate",
+ "scene": "apartment",
+ "role": "agent",
+ "seconds": 150,
+ "setting": "A shared-flat agency with a board of room ads. A university student sits with an agent who matches roommates for shared apartments.",
+ "twist": "the best match in the system turns out to be the student’s ex-partner",
+ "roles": [
+  {
+   "name": "Roommate Matching Agent",
+   "pose": "sit",
+   "goal": "You want to find a good match fast because the room becomes empty on Friday. You win if the student accepts one profile and books a meeting.",
+   "objectives": [
+    {
+     "text": "Ask about the student’s lifestyle",
+     "re": "early|late|smoke|pets|parties|quiet|cook"
+    },
+    {
+     "text": "Describe a profile",
+     "re": "she|he|this person|studies|works|likes"
+    },
+    {
+     "text": "Explain the matching score",
+     "re": "match|percent|score|compatible"
+    },
+    {
+     "text": "Handle the awkward surprise",
+     "re": "awkward|ex|another profile|next one"
+    },
+    {
+     "text": "Book a meeting",
+     "re": "meet|coffee|tomorrow|appointment|call"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "tell me about your habits",
+     "re": "your habits"
+    },
+    {
+     "label": "are you a neat freak?",
+     "re": "neat freak"
+    },
+    {
+     "label": "a ninety-five percent match",
+     "re": "percent match"
+    },
+    {
+     "label": "you two have a lot in common",
+     "re": "lot in common"
+    },
+    {
+     "label": "oh, that’s awkward",
+     "re": "that.?s awkward"
+    },
+    {
+     "label": "let’s skip that one",
+     "re": "skip that one"
+    },
+    {
+     "label": "a strong second option",
+     "re": "second option"
+    },
+    {
+     "label": "let’s set up a meeting",
+     "re": "set up a meeting"
+    }
+   ],
+   "starters": [
+    "Welcome! Tell me about your habits so I can find a match.",
+    "Hi! Let’s find you the perfect roommate."
+   ],
+   "bank": [
+    "Tell me about your habits.",
+    "Do you smoke?",
+    "Are you a neat freak?",
+    "Do you have friends over often?",
+    "The system found a ninety-five percent match.",
+    "You two have a lot in common.",
+    "Same university, same music.",
+    "Oh, that’s awkward.",
+    "Let’s skip that one.",
+    "I have a strong second option.",
+    "She’s a vet student and very quiet.",
+    "Let’s set up a meeting."
+   ],
+   "replies": [
+    {
+     "re": "hi|looking|room",
+     "say": [
+      "Tell me about your habits so I can find a match.",
+      "Do you smoke? Any pets?"
+     ]
+    },
+    {
+     "re": "early|morning|sleep",
+     "say": [
+      "Early bird, perfect.",
+      "Good, many people want a quiet roommate."
+     ]
+    },
+    {
+     "re": "clean|tidy|neat",
+     "say": [
+      "Are you a neat freak, or just tidy?",
+      "Good, cleaning is the number one problem."
+     ]
+    },
+    {
+     "re": "friends|parties|guests",
+     "say": [
+      "Small dinners are fine for most people.",
+      "No parties, noted."
+     ]
+    },
+    {
+     "re": "match|who|found",
+     "say": [
+      "The system found a ninety-five percent match. You two have a lot in common.",
+      "Same university, same music."
+     ]
+    },
+    {
+     "re": "name|daniel|know",
+     "say": [
+      "Oh, that’s awkward. Your ex?",
+      "I’m so sorry, the system doesn’t know that."
+     ]
+    },
+    {
+     "re": "no|never|skip",
+     "say": [
+      "Let’s skip that one. I have a strong second option.",
+      "Of course, next profile."
+     ]
+    },
+    {
+     "re": "second|another|who else",
+     "say": [
+      "She’s a vet student, very quiet, eighty-eight percent.",
+      "She cooks a lot and doesn’t smoke."
+     ]
+    },
+    {
+     "re": "meet|coffee|first",
+     "say": [
+      "Let’s set up a meeting. Tomorrow at five?",
+      "I’ll call her now."
+     ]
+    },
+    {
+     "re": "thanks|funny|laugh",
+     "say": [
+      "Small world, right?",
+      "It happens more than you think."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "University Student",
+   "pose": "sit",
+   "goal": "You want a calm, clean roommate because you’re in your final year. You win if you find a good match that isn’t your ex and meet them this week.",
+   "objectives": [
+    {
+     "text": "Describe your habits",
+     "re": "i wake up|i study|i don.?t smoke|i.?m tidy|quiet"
+    },
+    {
+     "text": "Say what you don’t want",
+     "re": "no parties|don.?t want|can.?t stand|no smoking"
+    },
+    {
+     "text": "Ask about the match",
+     "re": "who is|tell me about|what does|how old"
+    },
+    {
+     "text": "React to the surprise",
+     "re": "ex|no way|that.?s my|absolutely not"
+    },
+    {
+     "text": "Accept another option",
+     "re": "sounds good|let.?s meet|i.?d like to meet|she sounds"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I’m in my final year",
+     "re": "final year"
+    },
+    {
+     "label": "I can’t stand messy kitchens",
+     "re": "can.?t stand"
+    },
+    {
+     "label": "a night owl",
+     "re": "night owl"
+    },
+    {
+     "label": "wait, show me the photo",
+     "re": "show me the photo"
+    },
+    {
+     "label": "that’s my ex",
+     "re": "that.?s my ex"
+    },
+    {
+     "label": "absolutely not",
+     "re": "absolutely not"
+    },
+    {
+     "label": "what are the odds?",
+     "re": "what are the odds"
+    },
+    {
+     "label": "she sounds lovely",
+     "re": "sounds lovely"
+    }
+   ],
+   "starters": [
+    "Hi! I’m in my final year, so I need a calm place.",
+    "Thanks. I need a quiet roommate, please."
+   ],
+   "twistCard": "When the agent shows the ninety-five percent match, look at the photo and realize it’s your ex-partner.",
+   "bank": [
+    "I’m in my final year.",
+    "I wake up at seven.",
+    "I don’t smoke.",
+    "I’m tidy, but not a neat freak.",
+    "I can’t stand messy kitchens.",
+    "I don’t want a night owl.",
+    "Who is the match?",
+    "Wait, show me the photo.",
+    "That’s my ex.",
+    "Absolutely not.",
+    "What are the odds?",
+    "She sounds lovely."
+   ],
+   "replies": [
+    {
+     "re": "habits|tell me",
+     "say": [
+      "I’m in my final year. I wake up at seven and study a lot.",
+      "I need a calm place."
+     ]
+    },
+    {
+     "re": "smoke|pets",
+     "say": [
+      "I don’t smoke, and no pets, I’m allergic to cats.",
+      "No smoking, please."
+     ]
+    },
+    {
+     "re": "neat freak|clean",
+     "say": [
+      "I’m tidy, but not a neat freak. I can’t stand messy kitchens.",
+      "Clean kitchen is my only rule."
+     ]
+    },
+    {
+     "re": "friends|guests|parties",
+     "say": [
+      "Just one or two friends sometimes. No parties.",
+      "I don’t want a night owl."
+     ]
+    },
+    {
+     "re": "match|ninety|common",
+     "say": [
+      "Really? Who is the match? Tell me about them.",
+      "Ninety-five percent? Wow."
+     ]
+    },
+    {
+     "re": "university|music|name",
+     "say": [
+      "Wait, show me the photo… that’s my ex!",
+      "Daniel? That’s my ex. Absolutely not."
+     ]
+    },
+    {
+     "re": "awkward|sorry",
+     "say": [
+      "What are the odds? Of all the people in the city.",
+      "It’s okay, it’s actually funny."
+     ]
+    },
+    {
+     "re": "second|another|vet",
+     "say": [
+      "She sounds lovely. Does she cook?",
+      "Eighty-eight percent is great."
+     ]
+    },
+    {
+     "re": "meet|five|tomorrow",
+     "say": [
+      "Let’s meet tomorrow at five.",
+      "I’d like to meet her this week."
+     ]
+    },
+    {
+     "re": "small world",
+     "say": [
+      "Very small. Too small.",
+      "Please don’t tell Daniel."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Welcome! Let’s find you the perfect roommate. Tell me about your habits so I can find a match."
+  },
+  {
+   "r": 1,
+   "t": "Hi! I’m in my final year at university, so I need a calm place. I wake up at seven and study a lot."
+  },
+  {
+   "r": 0,
+   "t": "Good, many people want a quiet roommate. Do you smoke? Do you have friends over often?"
+  },
+  {
+   "r": 1,
+   "t": "I don’t smoke, and no parties. Just one or two friends sometimes. I don’t want a night owl."
+  },
+  {
+   "r": 0,
+   "t": "Noted. And cleaning? Are you a neat freak?"
+  },
+  {
+   "r": 1,
+   "t": "I’m tidy, but not a neat freak. Honestly, I can’t stand messy kitchens. That’s my only rule."
+  },
+  {
+   "r": 0,
+   "t": "Perfect. Okay, the system found a ninety-five percent match. You two have a lot in common: same university, same music."
+  },
+  {
+   "r": 1,
+   "t": "Really? Ninety-five percent? Wait, show me the photo… no way. That’s my ex.",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Oh, that’s awkward. I’m so sorry, the system doesn’t know that."
+  },
+  {
+   "r": 1,
+   "t": "Daniel? Absolutely not. What are the odds? Of all the people in the city."
+  },
+  {
+   "r": 0,
+   "t": "Let’s skip that one. I have a strong second option, an eighty-eight percent match."
+  },
+  {
+   "r": 1,
+   "t": "Okay, tell me about her. What does she study?"
+  },
+  {
+   "r": 0,
+   "t": "She’s a vet student, very quiet, she cooks a lot and she doesn’t smoke. She’s in a room near your campus."
+  },
+  {
+   "r": 1,
+   "t": "She sounds lovely. I’d like to meet her this week, before somebody else takes the room."
+  },
+  {
+   "r": 0,
+   "t": "Let’s set up a meeting. Tomorrow at five, at the café downstairs?"
+  },
+  {
+   "r": 1,
+   "t": "Tomorrow at five is perfect. And please, don’t show my profile to Daniel."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Moving Into a New Home",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A new apartment full of boxes on moving day, with the movers’ truck downstairs. Two roommates arrive with the keys and start moving in.",
+ "twist": "the sofa is too big to fit through the apartment door",
+ "roles": [
+  {
+   "name": "Moving Day Captain",
+   "pose": "stand",
+   "goal": "You want to finish moving in by six because the truck rental costs extra after that. You win if everything is inside, including a solution for the sofa.",
+   "objectives": [
+    {
+     "text": "Give instructions",
+     "re": "put it|take this|over there|carry|careful"
+    },
+    {
+     "text": "Check the boxes",
+     "re": "kitchen box|fragile|label|which room"
+    },
+    {
+     "text": "Mention the time",
+     "re": "six|hours|truck|extra"
+    },
+    {
+     "text": "Solve the sofa problem",
+     "re": "take the legs off|turn it|window|balcony|hoist"
+    },
+    {
+     "text": "Celebrate being moved in",
+     "re": "we did it|we.?re in|home|finally"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "let’s get the ball rolling",
+     "re": "ball rolling"
+    },
+    {
+     "label": "handle with care",
+     "re": "handle with care"
+    },
+    {
+     "label": "it says fragile",
+     "re": "says fragile"
+    },
+    {
+     "label": "we’re on the clock",
+     "re": "on the clock"
+    },
+    {
+     "label": "it won’t fit",
+     "re": "won.?t fit"
+    },
+    {
+     "label": "tilt it",
+     "re": "tilt it"
+    },
+    {
+     "label": "take the legs off",
+     "re": "take the legs off"
+    },
+    {
+     "label": "we’re officially in",
+     "re": "officially in"
+    }
+   ],
+   "starters": [
+    "Okay, keys in hand. Let’s get the ball rolling.",
+    "Welcome home! Boxes first, furniture after."
+   ],
+   "bank": [
+    "Let’s get the ball rolling.",
+    "Kitchen boxes go in the kitchen.",
+    "This one says fragile.",
+    "Handle with care.",
+    "We’re on the clock.",
+    "The truck costs extra after six.",
+    "The sofa won’t fit.",
+    "Tilt it a little.",
+    "Let’s take the legs off.",
+    "Try it on its side.",
+    "It’s in!",
+    "We’re officially in."
+   ],
+   "replies": [
+    {
+     "re": "where|this one|box",
+     "say": [
+      "Kitchen boxes go in the kitchen, check the labels.",
+      "Bedroom boxes, upstairs."
+     ]
+    },
+    {
+     "re": "fragile|glass|plates",
+     "say": [
+      "This one says fragile. Handle with care.",
+      "Put the plates on the counter."
+     ]
+    },
+    {
+     "re": "tired|break|rest",
+     "say": [
+      "Five minutes, we’re on the clock.",
+      "The truck costs extra after six."
+     ]
+    },
+    {
+     "re": "sofa|couch",
+     "say": [
+      "Okay, the sofa now. Lift on three.",
+      "Careful with the walls."
+     ]
+    },
+    {
+     "re": "stuck|fit|door",
+     "say": [
+      "It won’t fit. Tilt it a little.",
+      "Let’s take the legs off."
+     ]
+    },
+    {
+     "re": "legs|screwdriver|tools",
+     "say": [
+      "The screwdriver is in the tool box.",
+      "The legs screw off easily."
+     ]
+    },
+    {
+     "re": "side|angle|turn",
+     "say": [
+      "Try it on its side. Slowly.",
+      "Now turn it to the left."
+     ]
+    },
+    {
+     "re": "in|made it|worked",
+     "say": [
+      "It’s in! We’re officially in.",
+      "Yes! Put the legs back on."
+     ]
+    },
+    {
+     "re": "pizza|eat|hungry",
+     "say": [
+      "Pizza on the floor tonight.",
+      "First pizza in the new home, my treat."
+     ]
+    },
+    {
+     "re": "six|time|truck",
+     "say": [
+      "It’s 5:30, we made it.",
+      "I’ll return the truck now."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Muscle Roommate",
+   "pose": "stand",
+   "goal": "You want to help, but you hurt your back last month and must lift carefully. You win if you avoid heavy lifting alone and the sofa gets in without damage.",
+   "objectives": [
+    {
+     "text": "Ask where things go",
+     "re": "where does|where should|which room"
+    },
+    {
+     "text": "Warn about your back",
+     "re": "my back|careful|can.?t lift|heavy"
+    },
+    {
+     "text": "Notice the sofa problem",
+     "re": "stuck|too big|too wide|doesn.?t fit"
+    },
+    {
+     "text": "Suggest a technique",
+     "re": "legs|tilt|side|angle|measure"
+    },
+    {
+     "text": "Plan the evening",
+     "re": "pizza|unpack|tonight|sleep"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "where does this go?",
+     "re": "where does this go"
+    },
+    {
+     "label": "my back is still sore",
+     "re": "back is still sore"
+    },
+    {
+     "label": "lift with your legs",
+     "re": "lift with your legs"
+    },
+    {
+     "label": "it’s jammed in the doorway",
+     "re": "doorway"
+    },
+    {
+     "label": "measure it first",
+     "re": "measure it"
+    },
+    {
+     "label": "pivot",
+     "re": "pivot"
+    },
+    {
+     "label": "good as gold",
+     "re": "good as gold"
+    },
+    {
+     "label": "time for pizza",
+     "re": "time for pizza"
+    }
+   ],
+   "starters": [
+    "Where does this go? Kitchen or bedroom?",
+    "Okay, I’m ready. But remember, my back is still sore."
+   ],
+   "twistCard": "When you both carry the sofa to the door, say it’s too wide and gets stuck in the doorway.",
+   "bank": [
+    "Where does this go?",
+    "My back is still sore.",
+    "Let’s carry it together.",
+    "Lift with your legs.",
+    "It’s jammed in the doorway.",
+    "It’s too wide.",
+    "Let’s measure it first.",
+    "Pivot to the left.",
+    "Did we scratch the wall?",
+    "Good as gold.",
+    "Time for pizza.",
+    "We can unpack tomorrow."
+   ],
+   "replies": [
+    {
+     "re": "ball rolling|keys|welcome",
+     "say": [
+      "Where does this go? Kitchen or bedroom?",
+      "Okay, I’m ready."
+     ]
+    },
+    {
+     "re": "kitchen|labels|bedroom",
+     "say": [
+      "Got it. My back is still sore, so the light boxes for me.",
+      "Let’s carry the heavy ones together."
+     ]
+    },
+    {
+     "re": "fragile|care",
+     "say": [
+      "I’ll carry it like a baby.",
+      "Plates on the counter, done."
+     ]
+    },
+    {
+     "re": "clock|six|extra",
+     "say": [
+      "We still have two hours.",
+      "Okay, faster, but carefully."
+     ]
+    },
+    {
+     "re": "sofa|three|lift",
+     "say": [
+      "Lift with your legs, not your back.",
+      "On three. One, two, three."
+     ]
+    },
+    {
+     "re": "fit|tilt|won.?t",
+     "say": [
+      "It’s jammed in the doorway. It’s too wide.",
+      "Let’s measure it first."
+     ]
+    },
+    {
+     "re": "legs|screw",
+     "say": [
+      "Good idea, without the legs it’s smaller.",
+      "Here’s the screwdriver."
+     ]
+    },
+    {
+     "re": "side|turn",
+     "say": [
+      "Pivot to the left. Slowly… slowly…",
+      "Watch your fingers!"
+     ]
+    },
+    {
+     "re": "in|officially",
+     "say": [
+      "Good as gold. No scratches on the wall.",
+      "We did it."
+     ]
+    },
+    {
+     "re": "pizza|eat",
+     "say": [
+      "Time for pizza. We can unpack tomorrow.",
+      "Pizza on the floor sounds perfect."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, keys in hand. Welcome home! Let’s get the ball rolling. Boxes first, furniture after."
+  },
+  {
+   "r": 1,
+   "t": "Where does this go? Kitchen or bedroom? And remember, my back is still sore, so the light boxes for me."
+  },
+  {
+   "r": 0,
+   "t": "Kitchen boxes go in the kitchen, check the labels. Careful with that one, it says fragile. Handle with care."
+  },
+  {
+   "r": 1,
+   "t": "I’ll carry it like a baby. Plates on the counter, done. How much time do we have?"
+  },
+  {
+   "r": 0,
+   "t": "We’re on the clock. The truck costs extra after six, and it’s four now. Okay, the sofa. Lift on three."
+  },
+  {
+   "r": 1,
+   "t": "Let’s carry it together. Lift with your legs, not your back. One, two, three."
+  },
+  {
+   "r": 0,
+   "t": "Okay, through the door… wait, stop, stop.",
+   "twist": true
+  },
+  {
+   "r": 1,
+   "t": "It’s jammed in the doorway. It’s too wide. It doesn’t fit."
+  },
+  {
+   "r": 0,
+   "t": "It won’t fit like this. Tilt it a little. No… let’s take the legs off."
+  },
+  {
+   "r": 1,
+   "t": "Good idea, without the legs it’s smaller. Let’s measure it first, though."
+  },
+  {
+   "r": 0,
+   "t": "Eighty centimeters with legs, seventy without. The door is seventy-five. Here’s the screwdriver."
+  },
+  {
+   "r": 1,
+   "t": "Okay, legs off. Now try it on its side. Pivot to the left. Slowly… slowly…"
+  },
+  {
+   "r": 0,
+   "t": "It’s in! We’re officially in. Did we scratch the wall?"
+  },
+  {
+   "r": 1,
+   "t": "Good as gold. No scratches, and my back is okay. We did it."
+  },
+  {
+   "r": 0,
+   "t": "It’s 5:30, we made it before six. I’ll return the truck now."
+  },
+  {
+   "r": 1,
+   "t": "And when you come back, time for pizza. We can unpack tomorrow."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Moving Out",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "An almost empty apartment with clean floors and keys on the counter. Two roommates are moving out after two years and want their full security deposit back.",
+ "twist": "they take down a big poster and find a hole in the wall behind it, thirty minutes before the landlord’s inspection",
+ "roles": [
+  {
+   "name": "Deposit Defender",
+   "pose": "stand",
+   "goal": "You want the full deposit back because you need it for your new apartment. You win if you fix or honestly report the hole before the inspection.",
+   "objectives": [
+    {
+     "text": "Check the cleaning list",
+     "re": "clean|oven|floors|windows|fridge|list"
+    },
+    {
+     "text": "Mention the inspection",
+     "re": "landlord|inspection|thirty minutes|coming"
+    },
+    {
+     "text": "React to the hole",
+     "re": "hole|wall|poster|behind"
+    },
+    {
+     "text": "Decide how to fix it",
+     "re": "filler|spackle|patch|paint|hardware store"
+    },
+    {
+     "text": "Plan what to say to the landlord",
+     "re": "tell him|be honest|explain|show him"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "spotless",
+     "re": "spotless"
+    },
+    {
+     "label": "the deposit",
+     "re": "the deposit"
+    },
+    {
+     "label": "he’ll be here any minute",
+     "re": "any minute"
+    },
+    {
+     "label": "who made that hole?",
+     "re": "made that hole"
+    },
+    {
+     "label": "it’s been there forever",
+     "re": "there forever"
+    },
+    {
+     "label": "patch it up",
+     "re": "patch it up"
+    },
+    {
+     "label": "honesty is the best policy",
+     "re": "best policy"
+    },
+    {
+     "label": "we can talk about it",
+     "re": "talk about it"
+    }
+   ],
+   "starters": [
+    "Okay, final check before the landlord comes.",
+    "Two years in this place. Let’s get the deposit back."
+   ],
+   "bank": [
+    "The floors are spotless.",
+    "Did you clean the oven?",
+    "The fridge is empty and clean.",
+    "We need the deposit for the new place.",
+    "He’ll be here any minute.",
+    "Let’s take down the poster.",
+    "Who made that hole?",
+    "It’s been there forever.",
+    "We can patch it up.",
+    "The hardware store is open.",
+    "Honesty is the best policy.",
+    "Fingers crossed for the deposit."
+   ],
+   "replies": [
+    {
+     "re": "ready|done|clean",
+     "say": [
+      "The floors are spotless. Did you clean the oven?",
+      "Windows done, fridge done."
+     ]
+    },
+    {
+     "re": "oven|fridge",
+     "say": [
+      "Great. The fridge is empty and clean too.",
+      "Okay, the kitchen is perfect."
+     ]
+    },
+    {
+     "re": "landlord|time|when",
+     "say": [
+      "He’ll be here any minute, at three.",
+      "Thirty minutes, more or less."
+     ]
+    },
+    {
+     "re": "poster|wall|take down",
+     "say": [
+      "Let’s take down the poster too.",
+      "Careful with the tape."
+     ]
+    },
+    {
+     "re": "hole|behind",
+     "say": [
+      "Who made that hole? It’s big.",
+      "Oh no, the deposit."
+     ]
+    },
+    {
+     "re": "party|chair|remember",
+     "say": [
+      "Oh right, the birthday party. The chair hit the wall.",
+      "It’s been there forever, I forgot."
+     ]
+    },
+    {
+     "re": "filler|fix|patch",
+     "say": [
+      "We can patch it up with filler. The hardware store is open.",
+      "It needs to dry, though."
+     ]
+    },
+    {
+     "re": "dry|paint|time",
+     "say": [
+      "Fast filler dries in twenty minutes.",
+      "White paint on top, we have some left."
+     ]
+    },
+    {
+     "re": "tell|honest|hide",
+     "say": [
+      "Honesty is the best policy. We tell him and show the patch.",
+      "If he asks, we explain."
+     ]
+    },
+    {
+     "re": "deposit|money|pay",
+     "say": [
+      "If he takes something, we split it.",
+      "Fingers crossed for the deposit."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roommate with the Memories",
+   "pose": "stand",
+   "goal": "You want to leave on good terms with the landlord because you might need a reference later. You win if the hole is fixed and you tell the landlord the truth.",
+   "objectives": [
+    {
+     "text": "Talk about leaving",
+     "re": "miss|two years|memories|last time"
+    },
+    {
+     "text": "Help with the final cleaning",
+     "re": "i.?ll do|i cleaned|windows|bathroom|trash"
+    },
+    {
+     "text": "Remember how the hole happened",
+     "re": "party|birthday|chair|i think|remember"
+    },
+    {
+     "text": "Go get materials",
+     "re": "i.?ll run|i.?ll go|hardware|filler|buy"
+    },
+    {
+     "text": "Agree to be honest",
+     "re": "be honest|tell him|truth|reference"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I’m going to miss this place",
+     "re": "miss this place"
+    },
+    {
+     "label": "so many memories",
+     "re": "so many memories"
+    },
+    {
+     "label": "I scrubbed the bathroom",
+     "re": "scrubbed"
+    },
+    {
+     "label": "now I remember",
+     "re": "now i remember"
+    },
+    {
+     "label": "the birthday party",
+     "re": "birthday party"
+    },
+    {
+     "label": "I’ll run to the hardware store",
+     "re": "run to the hardware"
+    },
+    {
+     "label": "good as new",
+     "re": "good as new"
+    },
+    {
+     "label": "we need a good reference",
+     "re": "good reference"
+    }
+   ],
+   "starters": [
+    "I’m going to miss this place. So many memories.",
+    "Last check? I scrubbed the bathroom already."
+   ],
+   "twistCard": "When you take down the poster together, describe a big hole in the wall behind it.",
+   "bank": [
+    "I’m going to miss this place.",
+    "So many memories.",
+    "I scrubbed the bathroom.",
+    "The trash is out.",
+    "I cleaned the windows.",
+    "Now I remember.",
+    "It was the birthday party.",
+    "The chair hit the wall.",
+    "I’ll run to the hardware store.",
+    "Quick-dry filler.",
+    "Good as new.",
+    "We need a good reference."
+   ],
+   "replies": [
+    {
+     "re": "final check|landlord|deposit",
+     "say": [
+      "I’m going to miss this place. So many memories.",
+      "I scrubbed the bathroom already."
+     ]
+    },
+    {
+     "re": "oven|floors|kitchen",
+     "say": [
+      "The trash is out, and I cleaned the windows.",
+      "The oven was disgusting, but it’s clean now."
+     ]
+    },
+    {
+     "re": "minute|three|thirty",
+     "say": [
+      "Then let’s be fast.",
+      "Okay, last things."
+     ]
+    },
+    {
+     "re": "poster|take down",
+     "say": [
+      "I’ll hold the bottom.",
+      "It was my favorite poster."
+     ]
+    },
+    {
+     "re": "hole|who made",
+     "say": [
+      "Now I remember. It was the birthday party, the chair hit the wall.",
+      "Oops. That was me, I think."
+     ]
+    },
+    {
+     "re": "forever|forgot",
+     "say": [
+      "I put the poster there to hide it. I’m sorry.",
+      "I completely forgot."
+     ]
+    },
+    {
+     "re": "patch|filler|hardware",
+     "say": [
+      "I’ll run to the hardware store. Quick-dry filler.",
+      "Ten minutes, I’ll be back."
+     ]
+    },
+    {
+     "re": "paint|white|dry",
+     "say": [
+      "It looks good as new.",
+      "You can’t see it now."
+     ]
+    },
+    {
+     "re": "honest|tell him|explain",
+     "say": [
+      "Yes, we need a good reference for the next landlord.",
+      "I’ll tell him, it was my fault."
+     ]
+    },
+    {
+     "re": "split|pay",
+     "say": [
+      "No, I pay if there’s a cost. It was me.",
+      "Thank you, that’s fair."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, final check before the landlord comes. Two years in this place. We need the deposit for the new apartment."
+  },
+  {
+   "r": 1,
+   "t": "I’m going to miss this place. So many memories. I scrubbed the bathroom already, and the trash is out."
+  },
+  {
+   "r": 0,
+   "t": "The floors are spotless. Did you clean the oven? The fridge is empty and clean too."
+  },
+  {
+   "r": 1,
+   "t": "The oven was disgusting, but it’s clean now. I cleaned the windows too. When does he come?"
+  },
+  {
+   "r": 0,
+   "t": "He’ll be here any minute, at three. About thirty minutes. Let’s take down the poster too."
+  },
+  {
+   "r": 1,
+   "t": "I’ll hold the bottom… oh no. Look at that.",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Who made that hole? It’s big. Oh no, the deposit."
+  },
+  {
+   "r": 1,
+   "t": "Now I remember. It was the birthday party, the chair hit the wall. I put the poster there to hide it. I’m sorry."
+  },
+  {
+   "r": 0,
+   "t": "It’s been there forever and we both forgot. Okay, we can patch it up with filler. The hardware store is open."
+  },
+  {
+   "r": 1,
+   "t": "I’ll run to the hardware store. Quick-dry filler, it dries in twenty minutes. Ten minutes, I’ll be back."
+  },
+  {
+   "r": 0,
+   "t": "Go! I’ll find the white paint, we have some left in the closet."
+  },
+  {
+   "r": 1,
+   "t": "I’m back. Filler, then a little paint… look, it looks good as new. You can’t see it now."
+  },
+  {
+   "r": 0,
+   "t": "Perfect. But if he looks closely, he’ll see it. Honesty is the best policy. Let’s tell him and show the patch."
+  },
+  {
+   "r": 1,
+   "t": "Yes, we need a good reference for the next landlord. I’ll tell him, it was my fault."
+  },
+  {
+   "r": 0,
+   "t": "Thank you. If he takes something from the deposit, we can talk about it."
+  },
+  {
+   "r": 1,
+   "t": "No, I pay if there’s a cost. Okay, the doorbell. Fingers crossed for the deposit."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Packing for a Move",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A living room full of half-packed boxes, newspaper and a marker. Two roommates pack the night before the movers arrive at 8 a.m.",
+ "twist": "the last roll of packing tape runs out with ten boxes still open, and the stores are closed",
+ "roles": [
+  {
+   "name": "Packing Planner",
+   "pose": "kneel",
+   "goal": "You want everything packed tonight because the movers charge by the hour. You win if every box is closed and labeled before midnight.",
+   "objectives": [
+    {
+     "text": "Organize the packing",
+     "re": "label|room by room|this box|heavy ones|marker"
+    },
+    {
+     "text": "Protect fragile things",
+     "re": "wrap|newspaper|towel|fragile|glasses"
+    },
+    {
+     "text": "Discover the tape problem",
+     "re": "tape|out of|last roll|empty"
+    },
+    {
+     "text": "Find a creative solution",
+     "re": "fold the flaps|string|neighbor|suitcase|bags"
+    },
+    {
+     "text": "Confirm everything is ready",
+     "re": "done|ready|closed|all set|midnight"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "room by room",
+     "re": "room by room"
+    },
+    {
+     "label": "label everything",
+     "re": "label everything"
+    },
+    {
+     "label": "wrap it in newspaper",
+     "re": "in newspaper"
+    },
+    {
+     "label": "we’re out of tape",
+     "re": "out of tape"
+    },
+    {
+     "label": "everything’s closed",
+     "re": "everything.?s closed"
+    },
+    {
+     "label": "think outside the box",
+     "re": "outside the box"
+    },
+    {
+     "label": "fold the flaps",
+     "re": "fold the flaps"
+    },
+    {
+     "label": "we pulled it off",
+     "re": "pulled it off"
+    }
+   ],
+   "starters": [
+    "Okay, room by room. Kitchen first.",
+    "We have until midnight. Let’s label everything."
+   ],
+   "bank": [
+    "Room by room.",
+    "Label everything with the marker.",
+    "Heavy things in small boxes.",
+    "Wrap the glasses in newspaper.",
+    "This box is full.",
+    "Pass me the tape.",
+    "Oh no, we’re out of tape.",
+    "That was the last roll.",
+    "Everything’s closed now.",
+    "Let’s fold the flaps.",
+    "Use the suitcases too.",
+    "We pulled it off."
+   ],
+   "replies": [
+    {
+     "re": "start|where|first",
+     "say": [
+      "Room by room. Kitchen first.",
+      "Label everything with the marker."
+     ]
+    },
+    {
+     "re": "books|heavy",
+     "say": [
+      "Heavy things in small boxes, or nobody can lift them.",
+      "Books in the small boxes."
+     ]
+    },
+    {
+     "re": "glasses|plates|fragile",
+     "say": [
+      "Wrap them in newspaper, two sheets each.",
+      "Towels between the plates."
+     ]
+    },
+    {
+     "re": "full|close|tape",
+     "say": [
+      "Pass me the tape.",
+      "This one is full, close it."
+     ]
+    },
+    {
+     "re": "out|last roll|empty",
+     "say": [
+      "Oh no, we’re out of tape. That was the last roll.",
+      "Ten boxes still open."
+     ]
+    },
+    {
+     "re": "store|buy|open",
+     "say": [
+      "Everything’s closed now, it’s ten thirty.",
+      "The gas station? No, it doesn’t sell tape."
+     ]
+    },
+    {
+     "re": "neighbor|ask",
+     "say": [
+      "The neighbor moved last month, maybe he has some.",
+      "Good idea, knock on his door."
+     ]
+    },
+    {
+     "re": "fold|flaps|suitcase",
+     "say": [
+      "Let’s fold the flaps, they stay closed.",
+      "Use the suitcases for the clothes."
+     ]
+    },
+    {
+     "re": "label|marker",
+     "say": [
+      "Write the room on every side.",
+      "KITCHEN in big letters."
+     ]
+    },
+    {
+     "re": "done|finished|midnight",
+     "say": [
+      "We pulled it off, and it’s only 11:40.",
+      "All set for the movers."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Distracted Packer",
+   "pose": "kneel",
+   "goal": "You want to help, but you keep finding old memories in every drawer. You win if you pack your part and keep only the things that really matter.",
+   "objectives": [
+    {
+     "text": "Talk about what you find",
+     "re": "photo|look at this|i found|old|remember"
+    },
+    {
+     "text": "Ask what to keep",
+     "re": "keep|throw away|donate|do we need"
+    },
+    {
+     "text": "Help with the tape problem",
+     "re": "neighbor|knock|string|i.?ll ask"
+    },
+    {
+     "text": "Suggest a way to close boxes",
+     "re": "fold|flaps|tie|bags|suitcase"
+    },
+    {
+     "text": "Pack your part",
+     "re": "my boxes|i.?m done|i packed|closet"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "look what I found",
+     "re": "look what i found"
+    },
+    {
+     "label": "a trip down memory lane",
+     "re": "memory lane"
+    },
+    {
+     "label": "keep or toss?",
+     "re": "keep or toss"
+    },
+    {
+     "label": "we can donate it",
+     "re": "donate"
+    },
+    {
+     "label": "I’ll knock on his door",
+     "re": "knock on his door"
+    },
+    {
+     "label": "he saved us",
+     "re": "saved us"
+    },
+    {
+     "label": "tie them with string",
+     "re": "string"
+    },
+    {
+     "label": "my side is done",
+     "re": "my side is done"
+    }
+   ],
+   "starters": [
+    "Look what I found! Photos from our first year.",
+    "Okay, I’m packing the bedroom. Keep or toss?"
+   ],
+   "twistCard": "When you close a box, pull the tape and say the roll is empty and there’s no more.",
+   "bank": [
+    "Look what I found.",
+    "Photos from our first year.",
+    "It’s a trip down memory lane.",
+    "Keep or toss?",
+    "We can donate these clothes.",
+    "Do we need three umbrellas?",
+    "I’ll knock on his door.",
+    "He gave us half a roll.",
+    "He saved us.",
+    "Tie them with string.",
+    "My side is done.",
+    "The closet is empty."
+   ],
+   "replies": [
+    {
+     "re": "room by room|kitchen|label",
+     "say": [
+      "Look what I found! Photos from our first year.",
+      "Okay, but I’m doing the bedroom."
+     ]
+    },
+    {
+     "re": "focus|hurry|midnight",
+     "say": [
+      "Sorry! It’s a trip down memory lane.",
+      "Okay, okay, I’m packing."
+     ]
+    },
+    {
+     "re": "clothes|closet",
+     "say": [
+      "Keep or toss? This jacket is from 2019.",
+      "We can donate these clothes."
+     ]
+    },
+    {
+     "re": "umbrellas|need",
+     "say": [
+      "Do we need three umbrellas?",
+      "One umbrella, the rest to donate."
+     ]
+    },
+    {
+     "re": "tape|out|last roll",
+     "say": [
+      "Wait, the neighbor moved last month. I’ll knock on his door.",
+      "Do we have string?"
+     ]
+    },
+    {
+     "re": "neighbor|knock",
+     "say": [
+      "He gave us half a roll. He saved us.",
+      "He’s so nice, I’ll give him cookies."
+     ]
+    },
+    {
+     "re": "half|enough|ten",
+     "say": [
+      "Half a roll is for five boxes.",
+      "For the rest, let’s fold the flaps."
+     ]
+    },
+    {
+     "re": "fold|flaps|suitcase",
+     "say": [
+      "Or tie them with string, like old times.",
+      "Clothes in the suitcases, yes."
+     ]
+    },
+    {
+     "re": "label|write",
+     "say": [
+      "I’ll write BEDROOM on mine.",
+      "Fragile on the photo box."
+     ]
+    },
+    {
+     "re": "done|pulled|ready",
+     "say": [
+      "My side is done. The closet is empty.",
+      "Movers at eight, alarm at seven."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, we have until midnight. Room by room, kitchen first, and let’s label everything."
+  },
+  {
+   "r": 1,
+   "t": "Look what I found! Photos from our first year. It’s a trip down memory lane."
+  },
+  {
+   "r": 0,
+   "t": "Ha, cute, but focus! The movers charge by the hour. Wrap the glasses in newspaper, two sheets each."
+  },
+  {
+   "r": 1,
+   "t": "Okay, okay. Glasses done. Keep or toss? This jacket is from 2019. We can donate these clothes."
+  },
+  {
+   "r": 0,
+   "t": "Donate. Heavy things in small boxes, like the books. This box is full, pass me the tape."
+  },
+  {
+   "r": 1,
+   "t": "Here… wait. It’s empty. That was the last roll?",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Oh no, we’re out of tape. Ten boxes still open. And everything’s closed now, it’s ten thirty."
+  },
+  {
+   "r": 1,
+   "t": "Wait, the neighbor moved last month. I’ll knock on his door, maybe he has some."
+  },
+  {
+   "r": 0,
+   "t": "Good idea. Go. I’ll think outside the box. Ha, literally."
+  },
+  {
+   "r": 1,
+   "t": "He gave us half a roll. He saved us. I’ll give him cookies tomorrow."
+  },
+  {
+   "r": 0,
+   "t": "Half a roll is enough for five boxes. For the rest, let’s fold the flaps, they stay closed."
+  },
+  {
+   "r": 1,
+   "t": "Or tie them with string, like old times. And the clothes can go in the suitcases."
+  },
+  {
+   "r": 0,
+   "t": "Perfect. Write the room on every side. KITCHEN in big letters, FRAGILE on the glass box."
+  },
+  {
+   "r": 1,
+   "t": "BEDROOM on mine, and FRAGILE on the photo box. My side is done. The closet is empty."
+  },
+  {
+   "r": 0,
+   "t": "Everything is closed and labeled. We pulled it off, and it’s only 11:40."
+  },
+  {
+   "r": 1,
+   "t": "Movers at eight, alarm at seven. And I’m keeping those photos, they go in my backpack."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Unpacking Your Belongings",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A new bedroom at 11 p.m., surrounded by twenty unlabeled boxes. Two roommates are unpacking after a long moving day and want to sleep.",
+ "twist": "they can’t find the box with the bedsheets and pillows anywhere",
+ "roles": [
+  {
+   "name": "Exhausted Unpacker",
+   "pose": "kneel",
+   "goal": "You want to go to sleep because you have work at eight tomorrow. You win if you find something to sleep on and leave the rest for the weekend.",
+   "objectives": [
+    {
+     "text": "Say how you feel",
+     "re": "exhausted|tired|dead|my feet|sleep"
+    },
+    {
+     "text": "Decide what to unpack tonight",
+     "re": "only|just the|essentials|tonight|tomorrow"
+    },
+    {
+     "text": "Look for the bedding",
+     "re": "sheets|pillows|blanket|bedding|which box"
+    },
+    {
+     "text": "Complain about the labels",
+     "re": "labels|didn.?t label|no names|every box"
+    },
+    {
+     "text": "Find a temporary solution",
+     "re": "towels|jackets|sleeping bag|couch|coats"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I’m dead on my feet",
+     "re": "dead on my feet tonight"
+    },
+    {
+     "label": "just the essentials",
+     "re": "essentials"
+    },
+    {
+     "label": "where on earth are the sheets?",
+     "re": "where on earth"
+    },
+    {
+     "label": "every box looks the same",
+     "re": "looks the same"
+    },
+    {
+     "label": "we should’ve labeled them",
+     "re": "should.?ve labeled"
+    },
+    {
+     "label": "rummage through",
+     "re": "rummage"
+    },
+    {
+     "label": "it’ll have to do",
+     "re": "have to do"
+    },
+    {
+     "label": "tomorrow’s problem",
+     "re": "tomorrow.?s problem"
+    }
+   ],
+   "starters": [
+    "I’m dead on my feet tonight. Just the essentials, okay?",
+    "Let’s only unpack what we need tonight."
+   ],
+   "bank": [
+    "I’m dead on my feet tonight.",
+    "Just the essentials.",
+    "Toothbrush, phone charger, sheets.",
+    "Where on earth are the sheets?",
+    "Every box looks the same.",
+    "We should’ve labeled them.",
+    "Let’s rummage through these.",
+    "This one has shoes.",
+    "This one is books.",
+    "It’ll have to do.",
+    "Towels as a pillow?",
+    "Tomorrow’s problem."
+   ],
+   "replies": [
+    {
+     "re": "unpack|start|tonight",
+     "say": [
+      "Just the essentials. Toothbrush, charger, sheets.",
+      "Only what we need tonight."
+     ]
+    },
+    {
+     "re": "kitchen|plates|cups",
+     "say": [
+      "The kitchen can wait until Saturday.",
+      "Just two cups for coffee tomorrow."
+     ]
+    },
+    {
+     "re": "toothbrush|charger",
+     "say": [
+      "Found my toothbrush. Now the sheets.",
+      "My charger is in my backpack, phew."
+     ]
+    },
+    {
+     "re": "sheets|bedding|pillows",
+     "say": [
+      "Where on earth are the sheets? Every box looks the same.",
+      "I packed them in a big box… I think."
+     ]
+    },
+    {
+     "re": "label|marker",
+     "say": [
+      "We should’ve labeled them.",
+      "I know, I know."
+     ]
+    },
+    {
+     "re": "this one|open|shoes|books",
+     "say": [
+      "This one has shoes. This one is books.",
+      "Let’s rummage through these three."
+     ]
+    },
+    {
+     "re": "not here|nothing|can.?t find",
+     "say": [
+      "Maybe they’re still in the car.",
+      "Maybe at the old apartment!"
+     ]
+    },
+    {
+     "re": "towels|jackets|coats",
+     "say": [
+      "Towels as a pillow? It’ll have to do.",
+      "Jackets as a blanket, okay."
+     ]
+    },
+    {
+     "re": "sleeping bag|camping",
+     "say": [
+      "A sleeping bag! Even better.",
+      "Great, I take the sleeping bag."
+     ]
+    },
+    {
+     "re": "tomorrow|weekend|sleep",
+     "say": [
+      "Tomorrow’s problem. Good night.",
+      "The rest is for the weekend."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Organized Unpacker",
+   "pose": "kneel",
+   "goal": "You want to keep unpacking a little more because you hate chaos, but you know your roommate needs sleep. You win if you find a smart solution and agree on a weekend plan.",
+   "objectives": [
+    {
+     "text": "Suggest an unpacking plan",
+     "re": "one room|first|priority|bedroom first|plan"
+    },
+    {
+     "text": "Open and describe boxes",
+     "re": "this one|has|inside|it.?s full of"
+    },
+    {
+     "text": "Admit something about the labels",
+     "re": "my fault|i forgot|i thought|no labels|my bad|didn.?t label"
+    },
+    {
+     "text": "Offer something to sleep with",
+     "re": "sleeping bag|camping|towels|my blanket"
+    },
+    {
+     "text": "Set a weekend plan",
+     "re": "saturday|weekend|this time|label"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "let’s be smart about this",
+     "re": "smart about this"
+    },
+    {
+     "label": "this one’s full of",
+     "re": "full of"
+    },
+    {
+     "label": "my bad",
+     "re": "my bad"
+    },
+    {
+     "label": "I could’ve sworn",
+     "re": "could.?ve sworn"
+    },
+    {
+     "label": "I’ve got a camping sleeping bag",
+     "re": "camping sleeping bag"
+    },
+    {
+     "label": "problem solved",
+     "re": "problem solved"
+    },
+    {
+     "label": "Saturday is unpacking day",
+     "re": "unpacking day"
+    },
+    {
+     "label": "one box at a time",
+     "re": "one box at a time"
+    }
+   ],
+   "starters": [
+    "Let’s be smart about this. Bedroom first.",
+    "Okay, I hate chaos, but we need sleep."
+   ],
+   "twistCard": "When your roommate asks for the sheets, open the last big box and say it only has books.",
+   "bank": [
+    "Let’s be smart about this.",
+    "Bedroom first.",
+    "This one’s full of cables.",
+    "This one has cleaning stuff.",
+    "My bad, I didn’t label them.",
+    "I could’ve sworn they were in the blue box.",
+    "I’ve got a camping sleeping bag.",
+    "Problem solved, roommate.",
+    "Saturday is unpacking day.",
+    "One box at a time.",
+    "Let’s label everything next time.",
+    "Sleep well on the floor."
+   ],
+   "replies": [
+    {
+     "re": "essentials|tonight|only",
+     "say": [
+      "Let’s be smart about this. Bedroom first.",
+      "Okay, essentials only."
+     ]
+    },
+    {
+     "re": "sheets|where on earth|same",
+     "say": [
+      "I could’ve sworn they were in the blue box.",
+      "Let me check the big ones."
+     ]
+    },
+    {
+     "re": "labeled|label",
+     "say": [
+      "My bad, I didn’t label them.",
+      "I know, I was in a hurry."
+     ]
+    },
+    {
+     "re": "rummage|this one|shoes|books",
+     "say": [
+      "This one’s full of cables. This one has cleaning stuff.",
+      "No sheets anywhere."
+     ]
+    },
+    {
+     "re": "car|old apartment",
+     "say": [
+      "I checked the car, it’s empty.",
+      "No, I saw the box in the truck."
+     ]
+    },
+    {
+     "re": "towels|jackets|have to do",
+     "say": [
+      "Wait, I’ve got a camping sleeping bag.",
+      "Even better than towels."
+     ]
+    },
+    {
+     "re": "sleeping bag|even better",
+     "say": [
+      "Problem solved. You take it.",
+      "It’s warm, trust me."
+     ]
+    },
+    {
+     "re": "weekend|saturday",
+     "say": [
+      "Saturday is unpacking day. One box at a time.",
+      "Saturday morning, coffee and boxes."
+     ]
+    },
+    {
+     "re": "tomorrow|problem|good night",
+     "say": [
+      "Sleep well on the floor.",
+      "Good night. Next time we label everything."
+     ]
+    },
+    {
+     "re": "sorry|fault",
+     "say": [
+      "It’s okay, we were both tired.",
+      "Don’t worry about it."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "I’m dead on my feet tonight. I have work at eight. Let’s only unpack what we need tonight."
+  },
+  {
+   "r": 1,
+   "t": "Okay, I hate chaos, but you’re right. Let’s be smart about this. Bedroom first."
+  },
+  {
+   "r": 0,
+   "t": "Just the essentials. Toothbrush, phone charger, sheets. Found my toothbrush. Now the sheets."
+  },
+  {
+   "r": 1,
+   "t": "I could’ve sworn they were in the blue box. Let me check."
+  },
+  {
+   "r": 0,
+   "t": "Where on earth are the sheets? Every box looks the same. We should’ve labeled them."
+  },
+  {
+   "r": 1,
+   "t": "My bad, I didn’t label them. I was in a hurry this morning."
+  },
+  {
+   "r": 0,
+   "t": "It’s okay. Let’s rummage through these three. This one has shoes. This one is books."
+  },
+  {
+   "r": 1,
+   "t": "This one’s full of cables. This one has cleaning stuff. And the last big one… only books again. No sheets anywhere.",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Maybe they’re still in the car? Or at the old apartment?"
+  },
+  {
+   "r": 1,
+   "t": "I checked the car, it’s empty. And I saw the box in the truck, so it’s here somewhere."
+  },
+  {
+   "r": 0,
+   "t": "Then towels as a pillow and jackets as a blanket. It’ll have to do."
+  },
+  {
+   "r": 1,
+   "t": "Wait, I’ve got a camping sleeping bag in my closet bag. Even better than towels."
+  },
+  {
+   "r": 0,
+   "t": "A sleeping bag! That fixes everything. Thank you."
+  },
+  {
+   "r": 1,
+   "t": "Problem solved. Take it. And Saturday is unpacking day. One box at a time, with coffee."
+  },
+  {
+   "r": 0,
+   "t": "Deal. Saturday morning. The rest is tomorrow’s problem, or Saturday’s."
+  },
+  {
+   "r": 1,
+   "t": "Good night. Sleep well on the floor, and next time we label everything."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Arranging Furniture",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A rectangular living room with a sofa, a TV stand, a bookshelf and a desk in the middle of the floor. Two roommates try to arrange the furniture in a way that works for both.",
+ "twist": "when the sofa is finally in place, they realize it blocks the only power outlet in the room",
+ "roles": [
+  {
+   "name": "TV Lover",
+   "pose": "stand",
+   "goal": "You want the sofa facing the TV because movie nights are your favorite thing. You win if the sofa faces the TV and the TV has power.",
+   "objectives": [
+    {
+     "text": "Suggest where things go",
+     "re": "against the wall|in the corner|next to|in front of|by the window"
+    },
+    {
+     "text": "Explain your preference",
+     "re": "movie|watch|tv|facing"
+    },
+    {
+     "text": "Ask for help moving",
+     "re": "help me|grab|lift|push|on three|give me a hand"
+    },
+    {
+     "text": "Notice the outlet problem",
+     "re": "outlet|plug|socket|power|behind the sofa"
+    },
+    {
+     "text": "Agree on a final layout",
+     "re": "extension|cable|move it|final|deal"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "against the wall",
+     "re": "against the wall"
+    },
+    {
+     "label": "facing the TV",
+     "re": "facing the tv"
+    },
+    {
+     "label": "give me a hand",
+     "re": "give me a hand"
+    },
+    {
+     "label": "scoot it over",
+     "re": "scoot"
+    },
+    {
+     "label": "that looks way better",
+     "re": "way better"
+    },
+    {
+     "label": "where’s the outlet?",
+     "re": "where.?s the outlet"
+    },
+    {
+     "label": "an extension cord",
+     "re": "extension cord"
+    },
+    {
+     "label": "tuck the cable",
+     "re": "tuck the cable"
+    }
+   ],
+   "starters": [
+    "Okay, sofa first. I want it facing the TV.",
+    "Let’s move everything around. Give me a hand?"
+   ],
+   "bank": [
+    "Put the sofa against the wall.",
+    "It should be facing the TV.",
+    "Give me a hand with this.",
+    "Scoot it over a little.",
+    "That looks way better.",
+    "Where’s the outlet?",
+    "It’s behind the sofa.",
+    "The TV has no power.",
+    "We need an extension cord.",
+    "Tuck the cable under the rug.",
+    "Nobody will trip.",
+    "Movie night is saved."
+   ],
+   "replies": [
+    {
+     "re": "start|first|where",
+     "say": [
+      "Sofa first. Against the wall, facing the TV.",
+      "The TV goes on the long wall."
+     ]
+    },
+    {
+     "re": "window|light|view",
+     "say": [
+      "The light on the screen is a problem by the window.",
+      "The desk can go by the window."
+     ]
+    },
+    {
+     "re": "desk|work",
+     "say": [
+      "Your desk by the window, perfect for you.",
+      "Desk in the corner?"
+     ]
+    },
+    {
+     "re": "lift|three|heavy",
+     "say": [
+      "Give me a hand. On three.",
+      "Push from your side."
+     ]
+    },
+    {
+     "re": "left|right|over",
+     "say": [
+      "Scoot it over a little. Stop! Perfect.",
+      "A bit more to the left."
+     ]
+    },
+    {
+     "re": "nice|good|better",
+     "say": [
+      "That looks way better.",
+      "Now it feels like a real living room."
+     ]
+    },
+    {
+     "re": "plug|tv|turn on",
+     "say": [
+      "Where’s the outlet? It’s behind the sofa!",
+      "The TV has no power."
+     ]
+    },
+    {
+     "re": "move it again|move the sofa",
+     "say": [
+      "No, the sofa is perfect there.",
+      "Moving it again? My back says no."
+     ]
+    },
+    {
+     "re": "extension|cord|cable",
+     "say": [
+      "We need an extension cord. Tuck the cable under the rug.",
+      "Nobody will trip."
+     ]
+    },
+    {
+     "re": "done|perfect|deal",
+     "say": [
+      "Movie night is saved.",
+      "Deal. Popcorn tonight."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Work-From-Home Roommate",
+   "pose": "stand",
+   "goal": "You want your desk near the window and a power outlet for your laptop. You win if your desk gets light and you can plug in your laptop every day.",
+   "objectives": [
+    {
+     "text": "Say what you need",
+     "re": "my desk|laptop|light|charge|plug in"
+    },
+    {
+     "text": "Disagree politely",
+     "re": "i see your point|but|what about|maybe not"
+    },
+    {
+     "text": "Help move the furniture",
+     "re": "pushing|got it|lift|my side"
+    },
+    {
+     "text": "Find a solution for the outlet",
+     "re": "extension|power strip|cable|under the rug"
+    },
+    {
+     "text": "Check the final result",
+     "re": "looks good|works|perfect|happy"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I need natural light",
+     "re": "natural light"
+    },
+    {
+     "label": "I see your point, but",
+     "re": "see your point"
+    },
+    {
+     "label": "got it on my side",
+     "re": "my side"
+    },
+    {
+     "label": "watch the corner",
+     "re": "watch the corner"
+    },
+    {
+     "label": "a power strip",
+     "re": "power strip"
+    },
+    {
+     "label": "two birds, one stone",
+     "re": "birds, one stone"
+    },
+    {
+     "label": "I can live with that",
+     "re": "live with that"
+    },
+    {
+     "label": "it feels bigger",
+     "re": "feels bigger"
+    }
+   ],
+   "starters": [
+    "I need my desk by the window. I need natural light.",
+    "Okay, but my laptop needs a plug too."
+   ],
+   "twistCard": "When the sofa is in the perfect place, look for the plug and realize the only outlet is behind the sofa.",
+   "bank": [
+    "I need natural light.",
+    "My laptop needs a plug.",
+    "I see your point, but what about the desk?",
+    "Got it on my side.",
+    "Watch the corner!",
+    "The desk fits under the window.",
+    "Do we have a power strip?",
+    "A power strip for the TV and my laptop.",
+    "Two birds, one stone.",
+    "I can live with that.",
+    "It feels bigger now.",
+    "Let’s test the TV."
+   ],
+   "replies": [
+    {
+     "re": "sofa|facing|tv",
+     "say": [
+      "I see your point, but what about my desk?",
+      "Okay, the sofa there. My desk by the window."
+     ]
+    },
+    {
+     "re": "window|light|desk",
+     "say": [
+      "I need natural light, I work there all day.",
+      "The desk fits under the window."
+     ]
+    },
+    {
+     "re": "hand|three|lift|push",
+     "say": [
+      "Got it on my side.",
+      "Watch the corner!"
+     ]
+    },
+    {
+     "re": "over|left|stop",
+     "say": [
+      "Like this? Okay.",
+      "Perfect, don’t move it again."
+     ]
+    },
+    {
+     "re": "better|real living room",
+     "say": [
+      "It feels bigger now.",
+      "I like it, honestly."
+     ]
+    },
+    {
+     "re": "outlet|power|behind",
+     "say": [
+      "Oh no. And my laptop needs a plug too.",
+      "The only outlet in the room?"
+     ]
+    },
+    {
+     "re": "extension|cord",
+     "say": [
+      "Do we have a power strip? A power strip for the TV and my laptop.",
+      "Two birds, one stone."
+     ]
+    },
+    {
+     "re": "rug|trip|cable",
+     "say": [
+      "Under the rug, perfect. Nobody will trip.",
+      "I’ll tape the cable to the floor."
+     ]
+    },
+    {
+     "re": "deal|movie|saved",
+     "say": [
+      "I can live with that.",
+      "Movie night and work day, both happy."
+     ]
+    },
+    {
+     "re": "test|turn on",
+     "say": [
+      "Let’s test the TV. It works!",
+      "My laptop is charging. Great."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, let’s move everything around. Sofa first. I want it against the wall, facing the TV."
+  },
+  {
+   "r": 1,
+   "t": "I see your point, but what about my desk? I need it by the window. I need natural light, I work there all day."
+  },
+  {
+   "r": 0,
+   "t": "The desk by the window, perfect for you. And the light on the screen is a problem there anyway. Give me a hand with the sofa."
+  },
+  {
+   "r": 1,
+   "t": "Got it on my side. Watch the corner! Okay, lift on three."
+  },
+  {
+   "r": 0,
+   "t": "One, two, three. Now scoot it over a little. Stop! Perfect. That looks way better."
+  },
+  {
+   "r": 1,
+   "t": "It feels bigger now. Okay, my desk fits under the window. Now let’s plug everything in."
+  },
+  {
+   "r": 0,
+   "t": "Let me turn on the TV… where’s the outlet? Oh no, it’s behind the sofa!",
+   "twist": true
+  },
+  {
+   "r": 1,
+   "t": "The only outlet in the room? And my laptop needs a plug too."
+  },
+  {
+   "r": 0,
+   "t": "We can’t move the sofa again, my back says no. The TV has no power, though."
+  },
+  {
+   "r": 1,
+   "t": "Do we have a power strip? A power strip for the TV and my laptop, with one long cable."
+  },
+  {
+   "r": 0,
+   "t": "Yes, we need an extension cord with a power strip. I have one in the closet."
+  },
+  {
+   "r": 1,
+   "t": "Two birds, one stone. And we tuck the cable under the rug, so nobody trips."
+  },
+  {
+   "r": 0,
+   "t": "Tuck the cable under the rug, exactly. Okay, it’s connected."
+  },
+  {
+   "r": 1,
+   "t": "I can live with that. Let’s test the TV… it works! And my laptop is charging."
+  },
+  {
+   "r": 0,
+   "t": "Movie night is saved, and your work day too."
+  },
+  {
+   "r": 1,
+   "t": "Perfect. I’ll tape the end of the cable to the floor, just in case."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Decorating a Room",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A plain white bedroom with a bed, a lamp and a pile of frames and plants on the floor. A roommate is decorating their room with help from a friend with good taste.",
+ "twist": "they read the lease and see that nails and holes in the walls are not allowed",
+ "roles": [
+  {
+   "name": "Room Owner",
+   "pose": "stand",
+   "goal": "You want your room to feel like you, because it looks like a hospital room now. You win if you hang your art without breaking the lease rules.",
+   "objectives": [
+    {
+     "text": "Describe the style you want",
+     "re": "cozy|warm|boho|minimal|colorful|style"
+    },
+    {
+     "text": "Show your decorations",
+     "re": "frames|posters|plants|lights|rug|pillows"
+    },
+    {
+     "text": "Ask for an opinion",
+     "re": "what do you think|does it look|too much|where should"
+    },
+    {
+     "text": "React to the lease rule",
+     "re": "no nails|lease|not allowed|holes"
+    },
+    {
+     "text": "Choose a damage-free solution",
+     "re": "hooks|strips|lean|shelf|washi tape"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "it looks so bare",
+     "re": "bare"
+    },
+    {
+     "label": "I want it to feel cozy",
+     "re": "feel cozy"
+    },
+    {
+     "label": "a gallery wall",
+     "re": "gallery wall"
+    },
+    {
+     "label": "fairy lights",
+     "re": "fairy lights"
+    },
+    {
+     "label": "is it too much?",
+     "re": "too much"
+    },
+    {
+     "label": "no nails allowed",
+     "re": "no nails"
+    },
+    {
+     "label": "there goes my plan",
+     "re": "there goes my plan"
+    },
+    {
+     "label": "adhesive hooks",
+     "re": "adhesive hooks"
+    }
+   ],
+   "starters": [
+    "Help me, my room looks so bare. Like a hospital.",
+    "I want this room to feel cozy. Where do I start?"
+   ],
+   "bank": [
+    "It looks so bare.",
+    "I want it to feel cozy.",
+    "I bought six frames.",
+    "I want a gallery wall.",
+    "Fairy lights over the bed.",
+    "Plants on the window.",
+    "Is it too much?",
+    "Where should the big one go?",
+    "Wait, the lease says no nails.",
+    "No nails allowed?",
+    "There goes my plan.",
+    "Adhesive hooks are perfect."
+   ],
+   "replies": [
+    {
+     "re": "style|like|vibe",
+     "say": [
+      "I want it to feel cozy and warm, a little boho.",
+      "Colorful, but not crazy."
+     ]
+    },
+    {
+     "re": "frames|posters|art",
+     "say": [
+      "I bought six frames. I want a gallery wall over the desk.",
+      "These are my travel photos."
+     ]
+    },
+    {
+     "re": "plants|window",
+     "say": [
+      "Plants on the window and one big one in the corner.",
+      "The plant shop gave me a discount."
+     ]
+    },
+    {
+     "re": "lights|bed",
+     "say": [
+      "Fairy lights over the bed.",
+      "Warm lights, not blue ones."
+     ]
+    },
+    {
+     "re": "think|opinion|too much",
+     "say": [
+      "Is it too much? Be honest.",
+      "Where should the big one go?"
+     ]
+    },
+    {
+     "re": "hammer|nails|hang",
+     "say": [
+      "Wait, the lease says no nails. No holes at all.",
+      "No nails allowed? There goes my plan."
+     ]
+    },
+    {
+     "re": "hooks|strips|adhesive",
+     "say": [
+      "Adhesive hooks are perfect. They come off clean.",
+      "How much weight do they hold?"
+     ]
+    },
+    {
+     "re": "lean|shelf|floor",
+     "say": [
+      "Leaning the big one on the shelf looks cool.",
+      "I like the floor idea for the big frame."
+     ]
+    },
+    {
+     "re": "rug|pillows|color",
+     "say": [
+      "A yellow rug would make it warm.",
+      "More pillows on the bed, yes."
+     ]
+    },
+    {
+     "re": "looks|done|great",
+     "say": [
+      "Wow, it finally feels like me.",
+      "No more hospital room."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Friend with Good Taste",
+   "pose": "stand",
+   "goal": "You want to help your friend because you love interior design. You win if the room looks great and your friend keeps the deposit safe.",
+   "objectives": [
+    {
+     "text": "Give style advice",
+     "re": "less is more|mix|balance|warm|colors"
+    },
+    {
+     "text": "Suggest where to put things",
+     "re": "over the|next to|in the corner|above"
+    },
+    {
+     "text": "Warn about the lease",
+     "re": "lease|landlord|deposit|careful|check"
+    },
+    {
+     "text": "Offer a damage-free idea",
+     "re": "hooks|strips|lean|tape|tension rod"
+    },
+    {
+     "text": "Compliment the result",
+     "re": "looks amazing|love it|transformed|so you"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "less is more",
+     "re": "less is more"
+    },
+    {
+     "label": "odd numbers look better",
+     "re": "odd numbers"
+    },
+    {
+     "label": "hold on, did you check the lease?",
+     "re": "check the lease"
+    },
+    {
+     "label": "it pulls the room together",
+     "re": "pulls the room together"
+    },
+    {
+     "label": "command strips",
+     "re": "command strips"
+    },
+    {
+     "label": "lean it against the wall",
+     "re": "lean it"
+    },
+    {
+     "label": "it’s totally transformed",
+     "re": "transformed"
+    },
+    {
+     "label": "it’s so you",
+     "re": "so you"
+    }
+   ],
+   "starters": [
+    "Okay, show me everything you bought.",
+    "First, less is more. Let’s plan before we hang."
+   ],
+   "twistCard": "When your friend picks up the hammer, check the lease on your phone: no nails or holes in the walls.",
+   "bank": [
+    "Less is more, always.",
+    "Odd numbers look better.",
+    "Three frames, not six.",
+    "Put the big one above the desk.",
+    "A rug pulls the room together.",
+    "Hold on, did you check the lease?",
+    "The landlord might keep the deposit.",
+    "Use command strips.",
+    "They come off without marks.",
+    "Lean it against the wall.",
+    "It’s totally transformed.",
+    "It’s so you."
+   ],
+   "replies": [
+    {
+     "re": "bare|hospital|start",
+     "say": [
+      "Okay, show me everything you bought.",
+      "First, less is more. Let’s plan."
+     ]
+    },
+    {
+     "re": "cozy|boho|warm",
+     "say": [
+      "Warm lights and plants, that’s cozy.",
+      "Boho is perfect for this room."
+     ]
+    },
+    {
+     "re": "six|frames|gallery",
+     "say": [
+      "Odd numbers look better. Maybe five, not six.",
+      "Put the big one above the desk."
+     ]
+    },
+    {
+     "re": "too much|think",
+     "say": [
+      "It’s not too much if you leave some space.",
+      "Mix big and small frames."
+     ]
+    },
+    {
+     "re": "hammer|nails",
+     "say": [
+      "Hold on, did you check the lease first?",
+      "Careful, the landlord might keep the deposit."
+     ]
+    },
+    {
+     "re": "no nails|lease|plan",
+     "say": [
+      "Don’t worry, there are other ways. Use command strips.",
+      "Command strips come off without marks."
+     ]
+    },
+    {
+     "re": "weight|heavy|hold",
+     "say": [
+      "The big ones hold two kilos. Enough for these.",
+      "For the heaviest one, lean it against the wall."
+     ]
+    },
+    {
+     "re": "rug|pillows",
+     "say": [
+      "A rug pulls the room together.",
+      "Yellow pillows, they match the photos."
+     ]
+    },
+    {
+     "re": "lights|fairy",
+     "say": [
+      "Use the hooks for the lights too.",
+      "Warm white, good choice."
+     ]
+    },
+    {
+     "re": "done|finished|feels",
+     "say": [
+      "It’s totally transformed. It’s so you.",
+      "I love it. Send me a photo when the rug arrives."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Help me, my room looks so bare. Like a hospital. I want it to feel cozy."
+  },
+  {
+   "r": 1,
+   "t": "Okay, show me everything you bought. And remember, less is more. Let’s plan before we hang anything."
+  },
+  {
+   "r": 0,
+   "t": "I bought six frames for a gallery wall, fairy lights over the bed, and plants for the window."
+  },
+  {
+   "r": 1,
+   "t": "Odd numbers look better. Maybe five frames, not six. Put the big one above the desk."
+  },
+  {
+   "r": 0,
+   "t": "Is it too much? Be honest. I want it warm and a little boho, not crazy."
+  },
+  {
+   "r": 1,
+   "t": "It’s not too much if you leave some space. Okay, where’s the hammer? Wait. Hold on, did you check the lease?"
+  },
+  {
+   "r": 0,
+   "t": "The lease? Let me look on my phone… oh no. It says no nails allowed. No holes in the walls at all.",
+   "twist": true
+  },
+  {
+   "r": 1,
+   "t": "Careful, then. The landlord might keep the deposit for small holes."
+  },
+  {
+   "r": 0,
+   "t": "No nails allowed? There goes my plan. What do I do with five frames?"
+  },
+  {
+   "r": 1,
+   "t": "Don’t worry. Use command strips. They come off without marks, I use them in my apartment."
+  },
+  {
+   "r": 0,
+   "t": "Adhesive hooks are perfect, then. But do they hold the big frame?"
+  },
+  {
+   "r": 1,
+   "t": "The big strips hold two kilos. For the heaviest one, lean it against the wall on the desk."
+  },
+  {
+   "r": 0,
+   "t": "I love the leaning idea. And the fairy lights can go on the hooks too."
+  },
+  {
+   "r": 1,
+   "t": "Exactly. And a rug pulls the room together, maybe yellow, like your photos."
+  },
+  {
+   "r": 0,
+   "t": "Wow, it finally feels like me. No more hospital room."
+  },
+  {
+   "r": 1,
+   "t": "It’s totally transformed. It’s so you. And your deposit is safe."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Choosing Paint Colors",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A living room with furniture covered in plastic and two paint cans on the floor. Two roommates finally got permission from the landlord to paint one wall.",
+ "twist": "they open the can and the store mixed the wrong color: bright traffic-cone orange",
+ "roles": [
+  {
+   "name": "Color Dreamer",
+   "pose": "stand",
+   "goal": "You want a calm sage green wall because you read it reduces stress. You win if you end up with a color you both love on the wall today.",
+   "objectives": [
+    {
+     "text": "Describe the color you want",
+     "re": "sage|green|calm|soft|light"
+    },
+    {
+     "text": "Explain why you like it",
+     "re": "relax|stress|nature|calm|feel"
+    },
+    {
+     "text": "Open the paint",
+     "re": "open|lid|let.?s see|stir"
+    },
+    {
+     "text": "React to the wrong color",
+     "re": "orange|wrong|not what|traffic"
+    },
+    {
+     "text": "Decide what to do",
+     "re": "store|exchange|return|keep|mix"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "sage green",
+     "re": "sage green"
+    },
+    {
+     "label": "it’s soothing",
+     "re": "soothing"
+    },
+    {
+     "label": "an accent wall",
+     "re": "accent wall"
+    },
+    {
+     "label": "drumroll, please",
+     "re": "drumroll"
+    },
+    {
+     "label": "that’s not what we ordered",
+     "re": "not what we ordered"
+    },
+    {
+     "label": "it’s blinding",
+     "re": "blinding"
+    },
+    {
+     "label": "it’s growing on me",
+     "re": "growing on me"
+    },
+    {
+     "label": "let’s take it back",
+     "re": "take it back"
+    }
+   ],
+   "starters": [
+    "Okay, the big moment. Our sage green accent wall.",
+    "I can’t wait to see the sage green on the wall."
+   ],
+   "bank": [
+    "Our sage green accent wall.",
+    "It’s soothing.",
+    "Green reduces stress.",
+    "It feels like nature.",
+    "Drumroll, please.",
+    "Let me open the lid.",
+    "That’s not what we ordered.",
+    "It’s blinding.",
+    "It’s traffic-cone orange.",
+    "Let’s take it back to the store.",
+    "They close at six.",
+    "Actually, it’s growing on me."
+   ],
+   "replies": [
+    {
+     "re": "ready|start|plastic",
+     "say": [
+      "Okay, the big moment. Our sage green accent wall.",
+      "Furniture covered, tape on the edges. Ready."
+     ]
+    },
+    {
+     "re": "why green|green|color",
+     "say": [
+      "It’s soothing. Green reduces stress.",
+      "It feels like nature inside."
+     ]
+    },
+    {
+     "re": "open|lid|can",
+     "say": [
+      "Drumroll, please. Let me open the lid.",
+      "Let me stir it first."
+     ]
+    },
+    {
+     "re": "orange|wrong|bright",
+     "say": [
+      "That’s not what we ordered! It’s blinding.",
+      "It’s traffic-cone orange!"
+     ]
+    },
+    {
+     "re": "label|receipt|code",
+     "say": [
+      "The label says sage green. They mixed the wrong code.",
+      "Check the receipt, it says green."
+     ]
+    },
+    {
+     "re": "store|exchange|back",
+     "say": [
+      "Let’s take it back to the store. They close at six.",
+      "It’s four, we have time."
+     ]
+    },
+    {
+     "re": "keep|try|small",
+     "say": [
+      "Keep it? On the whole wall?",
+      "A small square, just to see."
+     ]
+    },
+    {
+     "re": "growing|actually|square",
+     "say": [
+      "Actually, it’s growing on me. No, it’s not.",
+      "It’s fun, but I can’t sleep with that."
+     ]
+    },
+    {
+     "re": "pillows|orange accents|small things",
+     "say": [
+      "Orange pillows with a green wall. Deal.",
+      "We can use the orange for the old chair."
+     ]
+    },
+    {
+     "re": "paint|now|green",
+     "say": [
+      "Okay, green on the wall, finally.",
+      "It looks exactly like the photo."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bold Roommate",
+   "pose": "stand",
+   "goal": "You secretly wanted a stronger color, but you agreed to green. You win if you get a little bit of bold color somewhere in the room.",
+   "objectives": [
+    {
+     "text": "Share your real opinion",
+     "re": "honestly|i wanted|bolder|boring|stronger"
+    },
+    {
+     "text": "Help prepare",
+     "re": "tape|plastic|cover|brush|roller"
+    },
+    {
+     "text": "React to the surprise color",
+     "re": "whoa|wow|bright|orange|ha"
+    },
+    {
+     "text": "Suggest a creative use",
+     "re": "chair|frame|small|pillows|door"
+    },
+    {
+     "text": "Agree on the plan",
+     "re": "okay|deal|let.?s go|store"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "it’s a bit safe",
+     "re": "bit safe"
+    },
+    {
+     "label": "I was hoping for something bolder",
+     "re": "bolder"
+    },
+    {
+     "label": "roller and brush ready",
+     "re": "roller"
+    },
+    {
+     "label": "whoa, that’s loud",
+     "re": "that.?s loud"
+    },
+    {
+     "label": "it’s like a sunset",
+     "re": "like a sunset"
+    },
+    {
+     "label": "a pop of color",
+     "re": "pop of color"
+    },
+    {
+     "label": "paint the old chair",
+     "re": "old chair"
+    },
+    {
+     "label": "best of both worlds",
+     "re": "best of both worlds"
+    }
+   ],
+   "starters": [
+    "Honestly, green is a bit safe. But okay.",
+    "Roller and brush ready. Let’s do this."
+   ],
+   "twistCard": "When your roommate opens the paint can, describe the color inside: bright traffic-cone orange.",
+   "bank": [
+    "It’s a bit safe.",
+    "I was hoping for something bolder.",
+    "Roller and brush ready.",
+    "The tape is on the edges.",
+    "Whoa, that’s loud.",
+    "It’s like a sunset.",
+    "I kind of love it.",
+    "Just a pop of color.",
+    "Let’s paint the old chair orange.",
+    "Best of both worlds.",
+    "I’ll drive to the store.",
+    "Green wall, orange chair."
+   ],
+   "replies": [
+    {
+     "re": "big moment|sage|accent",
+     "say": [
+      "Honestly, green is a bit safe. But okay.",
+      "I was hoping for something bolder, but fine."
+     ]
+    },
+    {
+     "re": "soothing|stress|nature",
+     "say": [
+      "I get it. It’s calm.",
+      "Okay, calm is good for us."
+     ]
+    },
+    {
+     "re": "ready|plastic|tape",
+     "say": [
+      "Roller and brush ready. The tape is on the edges.",
+      "Furniture is covered."
+     ]
+    },
+    {
+     "re": "drumroll|open",
+     "say": [
+      "Drumroll…",
+      "Come on, open it!"
+     ]
+    },
+    {
+     "re": "orange|not what|blinding",
+     "say": [
+      "Whoa, that’s loud. It’s like a sunset.",
+      "Ha! I kind of love it."
+     ]
+    },
+    {
+     "re": "take it back|store|six",
+     "say": [
+      "Okay, I’ll drive to the store.",
+      "Wait, before we return it…"
+     ]
+    },
+    {
+     "re": "keep|whole wall",
+     "say": [
+      "Not the wall, just a pop of color.",
+      "Let’s paint the old chair orange."
+     ]
+    },
+    {
+     "re": "chair|small|pillows",
+     "say": [
+      "Best of both worlds: green wall, orange chair.",
+      "A little orange for me, a lot of green for you."
+     ]
+    },
+    {
+     "re": "deal|okay",
+     "say": [
+      "Deal. I’ll drive to the store.",
+      "Green wall, orange chair. Perfect."
+     ]
+    },
+    {
+     "re": "green|finally|photo",
+     "say": [
+      "It actually looks great.",
+      "Okay, you were right about the green."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, the big moment. Our sage green accent wall. Furniture covered, tape on the edges."
+  },
+  {
+   "r": 1,
+   "t": "Roller and brush ready. Honestly, green is a bit safe. I was hoping for something bolder, but okay."
+  },
+  {
+   "r": 0,
+   "t": "It’s soothing! Green reduces stress, and it feels like nature inside. Trust me."
+  },
+  {
+   "r": 1,
+   "t": "Fine, calm is good for us. Come on, open it!"
+  },
+  {
+   "r": 0,
+   "t": "Drumroll, please. Let me open the lid and stir it…"
+  },
+  {
+   "r": 1,
+   "t": "Whoa, that’s loud. That’s not green. It’s orange!",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "That’s not what we ordered! It’s blinding. It’s traffic-cone orange! The label says sage green."
+  },
+  {
+   "r": 1,
+   "t": "Ha! It’s like a sunset. I kind of love it, honestly."
+  },
+  {
+   "r": 0,
+   "t": "You’re joking. We can’t sleep with an orange wall. Let’s take it back to the store. They close at six."
+  },
+  {
+   "r": 1,
+   "t": "Okay, I’ll drive to the store. But wait, before we return all of it, just a pop of color?"
+  },
+  {
+   "r": 0,
+   "t": "A pop of color where? Not on the wall."
+  },
+  {
+   "r": 1,
+   "t": "Let’s paint the old chair orange. Green wall for you, orange chair for me. Best of both worlds."
+  },
+  {
+   "r": 0,
+   "t": "Hmm. Actually, it’s growing on me. On a chair, it could look cool."
+  },
+  {
+   "r": 1,
+   "t": "Deal. I keep a little for the chair, and the store gives us the real green."
+  },
+  {
+   "r": 0,
+   "t": "Perfect. It’s four, we have time. Green wall, orange chair."
+  },
+  {
+   "r": 1,
+   "t": "And if anyone asks, it was all part of the plan."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Home Improvement",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A living room wall with a pencil mark, a drill, a level and a box with a new bookshelf. Two roommates try to put up a heavy shelf on a Saturday morning.",
+ "twist": "the drill goes all the way through the thin wall and they see light from the neighbor’s apartment",
+ "roles": [
+  {
+   "name": "DIY Enthusiast",
+   "pose": "stand",
+   "goal": "You want to install the shelf yourself because you watched three tutorials and want to save money. You win if you handle the mistake with the neighbor and get the shelf up safely.",
+   "objectives": [
+    {
+     "text": "Explain the plan",
+     "re": "mark|drill|level|screws|anchors"
+    },
+    {
+     "text": "Give safety instructions",
+     "re": "goggles|careful|hold it|step back|unplug"
+    },
+    {
+     "text": "Use the tools",
+     "re": "drilling|level|measure|screwdriver"
+    },
+    {
+     "text": "React to the hole in the wall",
+     "re": "through|other side|light|neighbor"
+    },
+    {
+     "text": "Fix the situation",
+     "re": "apologize|knock|patch|stud|another spot"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I watched a tutorial",
+     "re": "tutorial"
+    },
+    {
+     "label": "measure twice, cut once",
+     "re": "measure twice"
+    },
+    {
+     "label": "it’s level",
+     "re": "it.?s level"
+    },
+    {
+     "label": "wall anchors",
+     "re": "anchors"
+    },
+    {
+     "label": "safety goggles on",
+     "re": "goggles"
+    },
+    {
+     "label": "I went right through",
+     "re": "right through"
+    },
+    {
+     "label": "I can see daylight",
+     "re": "daylight"
+    },
+    {
+     "label": "find a stud",
+     "re": "stud"
+    }
+   ],
+   "starters": [
+    "Okay, I watched a tutorial. This will be easy.",
+    "Measure twice, cut once. Pass me the level."
+   ],
+   "bank": [
+    "I watched a tutorial.",
+    "Measure twice, cut once.",
+    "Pass me the level.",
+    "It’s level.",
+    "We need wall anchors.",
+    "Safety goggles on.",
+    "Hold the shelf still.",
+    "I’m drilling now.",
+    "Oops, I went right through.",
+    "I can see daylight.",
+    "Let’s knock on their door.",
+    "We need to find a stud."
+   ],
+   "replies": [
+    {
+     "re": "easy|sure|tutorial",
+     "say": [
+      "I watched a tutorial. This will be easy.",
+      "Three tutorials, actually."
+     ]
+    },
+    {
+     "re": "measure|where|height",
+     "say": [
+      "Measure twice, cut once. Pass me the level.",
+      "At eye level, one meter seventy."
+     ]
+    },
+    {
+     "re": "level|straight",
+     "say": [
+      "It’s level. Mark it with the pencil.",
+      "A little up on the left."
+     ]
+    },
+    {
+     "re": "screws|anchors",
+     "say": [
+      "We need wall anchors for a heavy shelf.",
+      "The anchors are in the small bag."
+     ]
+    },
+    {
+     "re": "goggles|safe|careful",
+     "say": [
+      "Safety goggles on, and step back.",
+      "Unplug it when you change the bit."
+     ]
+    },
+    {
+     "re": "drill|go|start",
+     "say": [
+      "I’m drilling now. Hold the shelf still.",
+      "Here we go."
+     ]
+    },
+    {
+     "re": "light|hole|through",
+     "say": [
+      "Oops, I went right through. I can see daylight.",
+      "That’s the neighbor’s living room!"
+     ]
+    },
+    {
+     "re": "neighbor|knock|sorry",
+     "say": [
+      "Let’s knock on their door and apologize.",
+      "I’ll pay for the repair."
+     ]
+    },
+    {
+     "re": "stud|another|spot",
+     "say": [
+      "We need to find a stud, the wood behind the wall.",
+      "The stud finder is in the toolbox."
+     ]
+    },
+    {
+     "re": "up|done|works",
+     "say": [
+      "The shelf is up, and it’s level.",
+      "Okay, I’m not a professional, but it worked."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cautious Helper",
+   "pose": "stand",
+   "goal": "You want the shelf up, but you don’t trust the drill and you want to avoid problems with the building. You win if you prevent a bigger mistake and help find a safer spot.",
+   "objectives": [
+    {
+     "text": "Express doubts",
+     "re": "are you sure|maybe we should|i don.?t know|professional"
+    },
+    {
+     "text": "Hold or pass tools",
+     "re": "here|holding|pass|got it"
+    },
+    {
+     "text": "Warn about the wall",
+     "re": "thin|hollow|sounds|knock on the wall"
+    },
+    {
+     "text": "React to the mistake",
+     "re": "oh no|light|hole|neighbor"
+    },
+    {
+     "text": "Suggest a better approach",
+     "re": "stud finder|another spot|patch|call|smaller screws"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "are you sure about this?",
+     "re": "sure about this"
+    },
+    {
+     "label": "this wall sounds hollow",
+     "re": "sounds hollow"
+    },
+    {
+     "label": "I’ve got it",
+     "re": "i.?ve got it"
+    },
+    {
+     "label": "easy does it",
+     "re": "easy does it"
+    },
+    {
+     "label": "I told you so",
+     "re": "told you so"
+    },
+    {
+     "label": "what a mess",
+     "re": "what a mess,"
+    },
+    {
+     "label": "a stud finder",
+     "re": "stud finder"
+    },
+    {
+     "label": "patch it up from both sides",
+     "re": "both sides"
+    }
+   ],
+   "starters": [
+    "Are you sure about this? It’s a heavy shelf.",
+    "I’ll hold it, you drill. But slowly."
+   ],
+   "twistCard": "When your roommate starts drilling, describe the drill going through the wall and light coming from the other side.",
+   "bank": [
+    "Are you sure about this?",
+    "Maybe we should call a professional.",
+    "This wall sounds hollow.",
+    "I’ve got it.",
+    "Easy does it.",
+    "Wait, stop the drill!",
+    "I told you so.",
+    "What a mess, but we can fix it.",
+    "Mrs. Green is going to kill us.",
+    "Use the stud finder.",
+    "We can patch it up from both sides.",
+    "Now the shelf looks great."
+   ],
+   "replies": [
+    {
+     "re": "tutorial|easy",
+     "say": [
+      "Are you sure about this? It’s a heavy shelf.",
+      "Maybe we should call a professional."
+     ]
+    },
+    {
+     "re": "level|pass|measure",
+     "say": [
+      "Here. I’ve got it.",
+      "The level says it’s straight."
+     ]
+    },
+    {
+     "re": "anchors|screws",
+     "say": [
+      "Good, use the anchors.",
+      "These walls are thin, though."
+     ]
+    },
+    {
+     "re": "goggles|step back",
+     "say": [
+      "Goggles on. I’m holding the shelf.",
+      "Easy does it."
+     ]
+    },
+    {
+     "re": "drilling|go",
+     "say": [
+      "Wait, this wall sounds hollow…",
+      "Slowly…"
+     ]
+    },
+    {
+     "re": "through|daylight|light",
+     "say": [
+      "I told you so. What a mess, but we can fix it.",
+      "Mrs. Green is going to kill us."
+     ]
+    },
+    {
+     "re": "knock|apologize|neighbor",
+     "say": [
+      "I’ll come with you. Bring cookies.",
+      "Let’s go now, before she finds it."
+     ]
+    },
+    {
+     "re": "stud|wood|finder",
+     "say": [
+      "Use the stud finder. It beeps when it finds wood.",
+      "There, it beeps here."
+     ]
+    },
+    {
+     "re": "patch|repair",
+     "say": [
+      "We can patch it up from both sides this afternoon.",
+      "I’ll buy filler for her side too."
+     ]
+    },
+    {
+     "re": "done|up|level",
+     "say": [
+      "Now the shelf looks great.",
+      "Okay, I admit it, you did a good job."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, I watched a tutorial. Three, actually. This will be easy. Measure twice, cut once. Pass me the level."
+  },
+  {
+   "r": 1,
+   "t": "Are you sure about this? It’s a heavy shelf. Maybe we should call a professional."
+  },
+  {
+   "r": 0,
+   "t": "Trust me. At eye level, one meter seventy… it’s level. We need wall anchors for a heavy shelf."
+  },
+  {
+   "r": 1,
+   "t": "Here, I’ve got it. But this wall sounds hollow when I knock on it. Listen."
+  },
+  {
+   "r": 0,
+   "t": "It’s fine, that’s normal. Safety goggles on, and step back. I’m drilling now. Hold the shelf still."
+  },
+  {
+   "r": 1,
+   "t": "Easy does it… slowly… wait, stop the drill!",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Oops, I went right through. I can see daylight. That’s the neighbor’s living room!"
+  },
+  {
+   "r": 1,
+   "t": "I told you so. What a mess, but we can fix it. Mrs. Green is going to kill us."
+  },
+  {
+   "r": 0,
+   "t": "Let’s knock on her door and apologize right now. I’ll pay for the repair."
+  },
+  {
+   "r": 1,
+   "t": "I’ll come with you. And bring the cookies from the kitchen."
+  },
+  {
+   "r": 0,
+   "t": "She was nice about it, thank goodness. Okay, we need to find a stud, the wood behind the wall."
+  },
+  {
+   "r": 1,
+   "t": "Use the stud finder. It beeps when it finds wood… there, it beeps here, twenty centimeters to the left."
+  },
+  {
+   "r": 0,
+   "t": "Perfect. Drilling into the stud, slowly this time. Okay, screws in."
+  },
+  {
+   "r": 1,
+   "t": "And we can patch it up from both sides this afternoon. I’ll buy filler for her side too."
+  },
+  {
+   "r": 0,
+   "t": "The shelf is up, and it’s level. I’m not a professional, but it worked."
+  },
+  {
+   "r": 1,
+   "t": "Now the shelf looks great. Okay, I admit it, you did a good job, after the hole."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Cleaning the Kitchen",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A messy kitchen after a weekend: greasy stove, full sink and crumbs everywhere. Two roommates do a deep clean on Sunday afternoon.",
+ "twist": "one roommate’s engagement ring slips off and falls down the sink drain",
+ "roles": [
+  {
+   "name": "Deep Cleaner",
+   "pose": "stand",
+   "goal": "You want a spotless kitchen because your parents visit tomorrow. You win if the kitchen is clean and the ring is safely out of the drain.",
+   "objectives": [
+    {
+     "text": "Split the cleaning jobs",
+     "re": "you do|i.?ll do|stove|counters|floor|fridge"
+    },
+    {
+     "text": "Talk about the products",
+     "re": "degreaser|soap|sponge|spray|gloves"
+    },
+    {
+     "text": "Describe the mess",
+     "re": "greasy|sticky|crumbs|disgusting|stains"
+    },
+    {
+     "text": "Help with the ring",
+     "re": "drain|don.?t run|turn off|trap|pipe"
+    },
+    {
+     "text": "Finish the job",
+     "re": "done|sparkling|spotless|clean"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "a deep clean",
+     "re": "deep clean"
+    },
+    {
+     "label": "elbow grease time",
+     "re": "grease time"
+    },
+    {
+     "label": "put on gloves",
+     "re": "put on gloves"
+    },
+    {
+     "label": "it’s caked on",
+     "re": "caked on"
+    },
+    {
+     "label": "don’t turn on the water!",
+     "re": "don.?t turn on the water"
+    },
+    {
+     "label": "the U-bend",
+     "re": "u-bend"
+    },
+    {
+     "label": "unscrew the pipe",
+     "re": "unscrew"
+    },
+    {
+     "label": "sparkling clean",
+     "re": "sparkling"
+    }
+   ],
+   "starters": [
+    "Okay, a deep clean today. My parents come tomorrow.",
+    "Gloves on. You take the stove, I take the sink?"
+   ],
+   "bank": [
+    "A deep clean today.",
+    "Put on gloves.",
+    "The stove is so greasy.",
+    "It’s caked on.",
+    "Elbow grease time.",
+    "Use the degreaser spray.",
+    "Wipe the counters.",
+    "Don’t turn on the water!",
+    "It’s in the U-bend.",
+    "Put a bucket under the sink.",
+    "Unscrew the pipe slowly.",
+    "Sparkling clean."
+   ],
+   "replies": [
+    {
+     "re": "start|where|what first",
+     "say": [
+      "You take the stove, I take the sink.",
+      "A deep clean today, my parents come tomorrow."
+     ]
+    },
+    {
+     "re": "stove|greasy|oven",
+     "say": [
+      "Use the degreaser spray. It’s caked on.",
+      "Elbow grease time."
+     ]
+    },
+    {
+     "re": "gloves|hands",
+     "say": [
+      "Put on gloves, the spray is strong.",
+      "Yellow gloves, under the sink."
+     ]
+    },
+    {
+     "re": "crumbs|counter|floor",
+     "say": [
+      "Wipe the counters first, then the floor.",
+      "The crumbs go in the trash, not on the floor."
+     ]
+    },
+    {
+     "re": "ring|drain|fell",
+     "say": [
+      "Don’t turn on the water!",
+      "Stop, nobody touch the tap."
+     ]
+    },
+    {
+     "re": "gone|lost|panic",
+     "say": [
+      "It’s not gone. It’s in the U-bend, under the sink.",
+      "Drains have a curve that catches things."
+     ]
+    },
+    {
+     "re": "bucket|pipe|unscrew",
+     "say": [
+      "Put a bucket under the sink and unscrew the pipe slowly.",
+      "I’ll hold the flashlight."
+     ]
+    },
+    {
+     "re": "found|got it|here",
+     "say": [
+      "You got it! It was stuck in the pipe.",
+      "Wash it with soap, it’s dirty."
+     ]
+    },
+    {
+     "re": "fridge|old food",
+     "say": [
+      "The fridge has a mystery container. Throw it out.",
+      "Check the dates on everything."
+     ]
+    },
+    {
+     "re": "done|clean|finished",
+     "say": [
+      "Sparkling clean. My mom will be impressed.",
+      "The kitchen has never looked better."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Newly Engaged Roommate",
+   "pose": "stand",
+   "goal": "You want to help clean, but you’re still not used to wearing your new engagement ring. You win if you get the ring back and learn to take it off when you clean.",
+   "objectives": [
+    {
+     "text": "Choose your cleaning job",
+     "re": "i.?ll take|i.?ll do|the sink|the fridge|dishes"
+    },
+    {
+     "text": "Talk about your ring",
+     "re": "ring|engaged|proposal|fiancé"
+    },
+    {
+     "text": "Panic about the drain",
+     "re": "drain|fell|oh no|my ring|gone"
+    },
+    {
+     "text": "Follow instructions to get it out",
+     "re": "bucket|flashlight|holding|unscrew|pipe"
+    },
+    {
+     "text": "Promise to be careful",
+     "re": "take it off|next time|ring dish|promise"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I’m still getting used to it",
+     "re": "getting used to it"
+    },
+    {
+     "label": "he proposed last week",
+     "re": "proposed"
+    },
+    {
+     "label": "it slipped off",
+     "re": "slipped off"
+    },
+    {
+     "label": "I’m freaking out",
+     "re": "i.?m freaking out"
+    },
+    {
+     "label": "my heart is in my throat",
+     "re": "heart is in my throat"
+    },
+    {
+     "label": "I can see it shining",
+     "re": "see it shining"
+    },
+    {
+     "label": "you’re a lifesaver",
+     "re": "you.?re a lifesaver"
+    },
+    {
+     "label": "a ring dish",
+     "re": "ring dish"
+    }
+   ],
+   "starters": [
+    "I’ll take the sink and the dishes.",
+    "Okay, deep clean. I’ll do the fridge first."
+   ],
+   "twistCard": "While washing dishes, describe your engagement ring slipping off and falling down the drain.",
+   "bank": [
+    "I’ll take the sink.",
+    "Look at my ring, by the way.",
+    "He proposed last week.",
+    "I’m still getting used to it.",
+    "Oh no, it slipped off!",
+    "It went down the drain.",
+    "I’m freaking out.",
+    "My heart is in my throat.",
+    "I’ll hold the flashlight.",
+    "I can see it shining.",
+    "You’re a total lifesaver.",
+    "I’m buying a ring dish today."
+   ],
+   "replies": [
+    {
+     "re": "deep clean|parents|gloves",
+     "say": [
+      "I’ll take the sink and the dishes.",
+      "Okay, but slowly, I’m tired."
+     ]
+    },
+    {
+     "re": "stove|greasy",
+     "say": [
+      "Rather you than me. That stove is a disaster.",
+      "I’ll do the dishes, then."
+     ]
+    },
+    {
+     "re": "ring|engaged|congrat",
+     "say": [
+      "He proposed last week. I’m still getting used to it.",
+      "Thank you! It’s a little big for my finger."
+     ]
+    },
+    {
+     "re": "soap|water|dishes",
+     "say": [
+      "Soap and hot water… oh no, it slipped off!",
+      "It went down the drain!"
+     ]
+    },
+    {
+     "re": "don.?t turn|stop|water",
+     "say": [
+      "I’m freaking out. My heart is in my throat.",
+      "Okay, okay, no water."
+     ]
+    },
+    {
+     "re": "u-bend|curve|gone",
+     "say": [
+      "So it’s still there? Please be there.",
+      "How do we get it out?"
+     ]
+    },
+    {
+     "re": "bucket|pipe|flashlight",
+     "say": [
+      "I’ll hold the flashlight.",
+      "Bucket is under the pipe."
+     ]
+    },
+    {
+     "re": "unscrew|open|slowly",
+     "say": [
+      "I can see it shining! It’s there!",
+      "Careful, careful."
+     ]
+    },
+    {
+     "re": "found|got it",
+     "say": [
+      "You’re a lifesaver. Thank you, thank you.",
+      "I almost cried."
+     ]
+    },
+    {
+     "re": "next time|take it off|careful",
+     "say": [
+      "I’m buying a ring dish today. No rings when I clean.",
+      "I promise, rings off for dishes."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, a deep clean today. My parents come tomorrow. Gloves on. You take the sink, I take the stove?"
+  },
+  {
+   "r": 1,
+   "t": "I’ll take the sink and the dishes. Rather you than me, that stove is a disaster. Look at my ring, by the way."
+  },
+  {
+   "r": 0,
+   "t": "Oh, it’s beautiful! Congratulations again. Put on gloves, the spray is strong."
+  },
+  {
+   "r": 1,
+   "t": "He proposed last week. I’m still getting used to it. It’s a little big for my finger."
+  },
+  {
+   "r": 0,
+   "t": "The stove is so greasy. It’s caked on. Okay, elbow grease time with the degreaser spray."
+  },
+  {
+   "r": 1,
+   "t": "Soap and hot water for these pans…"
+  },
+  {
+   "r": 0,
+   "t": "You okay?",
+   "twist": true
+  },
+  {
+   "r": 1,
+   "t": "Oh no, it slipped off! My ring went down the drain! I’m freaking out!"
+  },
+  {
+   "r": 0,
+   "t": "Don’t turn on the water! Nobody touch the tap. It’s not gone, it’s probably in the U-bend, under the sink."
+  },
+  {
+   "r": 1,
+   "t": "My heart is in my throat. So it’s still there? How do we get it out?"
+  },
+  {
+   "r": 0,
+   "t": "Drains have a curve that catches things. Put a bucket under the sink, and I’ll unscrew the pipe slowly."
+  },
+  {
+   "r": 1,
+   "t": "Bucket is under the pipe. I’ll hold the flashlight."
+  },
+  {
+   "r": 0,
+   "t": "Unscrewing… slowly… dirty water everywhere, sorry. Do you see anything?"
+  },
+  {
+   "r": 1,
+   "t": "I can see it shining! It’s there! You got it. You’re a lifesaver."
+  },
+  {
+   "r": 0,
+   "t": "Wash it with soap, it’s dirty. Then back to work, the kitchen needs to be sparkling clean."
+  },
+  {
+   "r": 1,
+   "t": "And I’m buying a ring dish today. No rings when I clean, I promise."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Cleaning the Bathroom",
+ "scene": "bathroom",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A small bathroom with a shower, a mirror covered in toothpaste spots and a basket of cleaning products. Two roommates take turns cleaning the bathroom this week, and it’s a shared job today.",
+ "twist": "the glass shower door comes off its track and almost falls",
+ "roles": [
+  {
+   "name": "Bathroom Boss",
+   "pose": "kneel",
+   "goal": "You want the bathroom perfect because a friend is staying with you this weekend. You win if the bathroom is clean and the shower door is safe.",
+   "objectives": [
+    {
+     "text": "Divide the tasks",
+     "re": "you do|i.?ll do|toilet|mirror|shower|floor"
+    },
+    {
+     "text": "Choose the right products",
+     "re": "glass cleaner|bleach|scrub|brush|vinegar"
+    },
+    {
+     "text": "Comment on the dirt",
+     "re": "mold|limescale|grime|gross|spots"
+    },
+    {
+     "text": "React to the shower door",
+     "re": "door|track|falling|hold it"
+    },
+    {
+     "text": "Make the door safe",
+     "re": "put it back|tape|don.?t use|landlord|fix"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "let’s divide and conquer",
+     "re": "divide and conquer"
+    },
+    {
+     "label": "I’ll scrub the tub",
+     "re": "scrub the tub"
+    },
+    {
+     "label": "limescale",
+     "re": "limescale"
+    },
+    {
+     "label": "it’s gross",
+     "re": "it.?s gross"
+    },
+    {
+     "label": "it has to be perfect",
+     "re": "has to be perfect"
+    },
+    {
+     "label": "hold it, don’t let go!",
+     "re": "don.?t let go"
+    },
+    {
+     "label": "it came off the track",
+     "re": "off the track"
+    },
+    {
+     "label": "don’t use the shower",
+     "re": "don.?t use the shower"
+    }
+   ],
+   "starters": [
+    "Let’s divide and conquer. Toilet and floor for me.",
+    "Okay, the bathroom. I’ll scrub the tub."
+   ],
+   "bank": [
+    "Let’s divide and conquer.",
+    "I’ll scrub the tub.",
+    "You do the mirror and the sink.",
+    "Open the window, please.",
+    "There’s limescale on the tap.",
+    "Vinegar works for limescale.",
+    "The grout is black.",
+    "It’s gross.",
+    "Hold it, don’t let go!",
+    "It came off the track.",
+    "Don’t use the shower tonight.",
+    "I’ll message the landlord."
+   ],
+   "replies": [
+    {
+     "re": "start|what first|divide",
+     "say": [
+      "Let’s divide and conquer. Toilet and floor for me.",
+      "You do the mirror and the sink."
+     ]
+    },
+    {
+     "re": "products|spray|which",
+     "say": [
+      "Glass cleaner for the mirror, vinegar for the tap.",
+      "No bleach with other products, open the window."
+     ]
+    },
+    {
+     "re": "window|smell|air",
+     "say": [
+      "Open the window, please. It smells strong.",
+      "Yes, fresh air first."
+     ]
+    },
+    {
+     "re": "tap|white|spots",
+     "say": [
+      "There’s limescale on the tap. Vinegar works.",
+      "Let it sit for ten minutes."
+     ]
+    },
+    {
+     "re": "grout|black|mold",
+     "say": [
+      "The grout is black. It’s gross.",
+      "Use the old toothbrush."
+     ]
+    },
+    {
+     "re": "door|shower|track",
+     "say": [
+      "Hold it, don’t let go! It came off the track.",
+      "Careful, it’s glass!"
+     ]
+    },
+    {
+     "re": "back|put it|lift",
+     "say": [
+      "Let’s lift it together and put it back in the track.",
+      "Slowly, the bottom first."
+     ]
+    },
+    {
+     "re": "works|stays|safe",
+     "say": [
+      "It stays, but it’s loose. Don’t use the shower tonight.",
+      "Tape it for now."
+     ]
+    },
+    {
+     "re": "landlord|repair",
+     "say": [
+      "I’ll message the landlord with a photo.",
+      "He has to fix it before the weekend."
+     ]
+    },
+    {
+     "re": "done|clean|finished",
+     "say": [
+      "It’s finally clean.",
+      "My friend will think we’re very organized."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reluctant Scrubber",
+   "pose": "kneel",
+   "goal": "You hate cleaning the bathroom, but it’s your turn too. You win if you do your part well and nobody gets hurt with the glass.",
+   "objectives": [
+    {
+     "text": "Complain a little",
+     "re": "ugh|hate|do i have to|gross|disgusting"
+    },
+    {
+     "text": "Ask how to clean something",
+     "re": "how do i|what do i use|which spray|does this work"
+    },
+    {
+     "text": "Clean your part",
+     "re": "i.?m cleaning|i scrubbed|mirror is done|sink is done"
+    },
+    {
+     "text": "Notice the door moving",
+     "re": "moving|wobbly|loose|it.?s falling"
+    },
+    {
+     "text": "Help make it safe",
+     "re": "i.?ve got it|holding|lift|tape"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "do I have to?",
+     "re": "do i have to"
+    },
+    {
+     "label": "rock, paper, scissors",
+     "re": "rock, paper"
+    },
+    {
+     "label": "what do I use for this?",
+     "re": "what do i use"
+    },
+    {
+     "label": "streak-free",
+     "re": "streak-free|streak free"
+    },
+    {
+     "label": "it’s wobbly",
+     "re": "wobbly"
+    },
+    {
+     "label": "whoa, it’s falling",
+     "re": "it.?s falling"
+    },
+    {
+     "label": "I’ve got the bottom",
+     "re": "got the bottom"
+    },
+    {
+     "label": "that was a close call",
+     "re": "close call"
+    }
+   ],
+   "starters": [
+    "Do I have to? Rock, paper, scissors for the toilet?",
+    "Ugh, the bathroom. Okay, what do I use for the mirror?"
+   ],
+   "twistCard": "While cleaning the shower glass, describe the door wobbling and coming off its track.",
+   "bank": [
+    "Do I have to?",
+    "Rock, paper, scissors for the toilet?",
+    "What do I use for this?",
+    "The mirror is streak-free.",
+    "The sink is done.",
+    "Ugh, there’s hair everywhere.",
+    "The shower door is wobbly.",
+    "Whoa, it’s falling!",
+    "I’ve got the bottom.",
+    "That was a close call.",
+    "I’ll get the tape.",
+    "No showers until it’s fixed."
+   ],
+   "replies": [
+    {
+     "re": "divide|toilet|floor",
+     "say": [
+      "Do I have to? Rock, paper, scissors for the toilet?",
+      "Fine, the mirror and the sink."
+     ]
+    },
+    {
+     "re": "mirror|sink",
+     "say": [
+      "What do I use for this? The blue spray?",
+      "The mirror is streak-free. Look."
+     ]
+    },
+    {
+     "re": "vinegar|limescale",
+     "say": [
+      "Vinegar? It smells like salad.",
+      "Okay, I’ll let it sit."
+     ]
+    },
+    {
+     "re": "grout|gross|toothbrush",
+     "say": [
+      "Ugh, there’s hair everywhere too.",
+      "This is the worst job in the house."
+     ]
+    },
+    {
+     "re": "shower|cleaning the door",
+     "say": [
+      "The shower door is wobbly. Look, it’s moving.",
+      "Whoa, it’s falling!"
+     ]
+    },
+    {
+     "re": "hold|don.?t let go|track",
+     "say": [
+      "I’ve got the bottom. Slowly.",
+      "I’m holding it, I’m holding it."
+     ]
+    },
+    {
+     "re": "back|lift",
+     "say": [
+      "On three, back into the track.",
+      "Okay, it’s in, but it’s loose."
+     ]
+    },
+    {
+     "re": "tape|safe|shower tonight",
+     "say": [
+      "I’ll get the tape. No showers until it’s fixed.",
+      "That was a close call."
+     ]
+    },
+    {
+     "re": "landlord|photo",
+     "say": [
+      "Send him a video, he responds faster.",
+      "Tell him it almost broke."
+     ]
+    },
+    {
+     "re": "done|clean|friend",
+     "say": [
+      "Okay, I admit it looks great.",
+      "Next week it’s your turn for the toilet."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, the bathroom. My friend is staying this weekend, so it has to be perfect. Let’s divide and conquer."
+  },
+  {
+   "r": 1,
+   "t": "Do I have to? Rock, paper, scissors for the toilet?"
+  },
+  {
+   "r": 0,
+   "t": "Ha, no. Toilet and floor for me, and I’ll scrub the tub. You do the mirror and the sink."
+  },
+  {
+   "r": 1,
+   "t": "Fine. What do I use for this? The blue spray? And open the window, it smells strong."
+  },
+  {
+   "r": 0,
+   "t": "Glass cleaner for the mirror. And there’s limescale on the tap, vinegar works for limescale. Let it sit."
+  },
+  {
+   "r": 1,
+   "t": "The mirror is streak-free. Look. The sink is done too. Ugh, there’s hair everywhere in the shower."
+  },
+  {
+   "r": 0,
+   "t": "The grout is black. It’s gross. Use the old toothbrush. I’ll do the shower glass."
+  },
+  {
+   "r": 1,
+   "t": "Wait, the shower door is wobbly. Look, it’s moving… whoa, it’s falling!",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "Hold it, don’t let go! It came off the track! Careful, it’s glass!"
+  },
+  {
+   "r": 1,
+   "t": "I’ve got the bottom. I’m holding it. What do we do?"
+  },
+  {
+   "r": 0,
+   "t": "Let’s lift it together and put it back in the track. Slowly, the bottom first. On three."
+  },
+  {
+   "r": 1,
+   "t": "One, two, three… it’s in. That was a close call. But it’s still loose."
+  },
+  {
+   "r": 0,
+   "t": "It stays, but it’s not safe. Don’t use the shower tonight. I’ll get tape for now."
+  },
+  {
+   "r": 1,
+   "t": "I’ll get the tape. No showers until it’s fixed. Send the landlord a video, he responds faster."
+  },
+  {
+   "r": 0,
+   "t": "Good idea. I’ll message the landlord now. He has to fix it before the weekend."
+  },
+  {
+   "r": 1,
+   "t": "Okay, I admit the bathroom looks great. But next week it’s your turn for the toilet."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Vacuuming and Sweeping",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A living room with a dusty rug, a broom and an old bag vacuum cleaner. Two roommates clean the floors before a birthday party tonight.",
+ "twist": "the vacuum bag bursts and a cloud of dust covers the whole living room",
+ "roles": [
+  {
+   "name": "Party Host",
+   "pose": "stand",
+   "goal": "You want clean floors because twenty people are coming to your birthday party at eight. You win if the floor is clean again before the guests arrive.",
+   "objectives": [
+    {
+     "text": "Plan the floor cleaning",
+     "re": "vacuum|sweep|mop|rug|corners"
+    },
+    {
+     "text": "Mention the party",
+     "re": "party|guests|eight|birthday|tonight"
+    },
+    {
+     "text": "Use the machine",
+     "re": "turn it on|plug it in|suction|power"
+    },
+    {
+     "text": "React to the dust cloud",
+     "re": "dust|cloud|everywhere|burst|cough"
+    },
+    {
+     "text": "Fix the mess",
+     "re": "windows|broom|new bag|borrow|start again"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "under the sofa",
+     "re": "under the sofa"
+    },
+    {
+     "label": "the dust bunnies",
+     "re": "dust bunnies"
+    },
+    {
+     "label": "it has no suction",
+     "re": "no suction"
+    },
+    {
+     "label": "the bag is full",
+     "re": "bag is full"
+    },
+    {
+     "label": "it exploded",
+     "re": "exploded"
+    },
+    {
+     "label": "I can’t breathe",
+     "re": "can.?t breathe"
+    },
+    {
+     "label": "back to square one",
+     "re": "square one"
+    },
+    {
+     "label": "in the nick of time",
+     "re": "nick of time"
+    }
+   ],
+   "starters": [
+    "Okay, the floors. Twenty people come at eight.",
+    "Let’s vacuum the rug and sweep the kitchen."
+   ],
+   "bank": [
+    "Let’s vacuum the rug first.",
+    "Don’t forget under the sofa.",
+    "Look at those dust bunnies.",
+    "It has no suction.",
+    "I think the bag is full.",
+    "What was that noise?",
+    "It exploded!",
+    "I can’t breathe.",
+    "Open all the windows!",
+    "We’re back to square one.",
+    "Can we borrow the neighbor’s vacuum?",
+    "We finished in the nick of time."
+   ],
+   "replies": [
+    {
+     "re": "start|first|plan",
+     "say": [
+      "Vacuum the rug first, then sweep the kitchen.",
+      "Don’t forget under the sofa."
+     ]
+    },
+    {
+     "re": "sofa|corners|dust",
+     "say": [
+      "Look at those dust bunnies.",
+      "The corners are the worst."
+     ]
+    },
+    {
+     "re": "plug|on|start",
+     "say": [
+      "It has no suction. I think the bag is full.",
+      "It’s making a weird noise."
+     ]
+    },
+    {
+     "re": "bag|change|full",
+     "say": [
+      "We don’t have new bags.",
+      "Just one more minute, it still works a little."
+     ]
+    },
+    {
+     "re": "burst|exploded|dust|noise",
+     "say": [
+      "It exploded! Dust everywhere!",
+      "I can’t breathe. Open all the windows!"
+     ]
+    },
+    {
+     "re": "windows|air|cough",
+     "say": [
+      "We’re back to square one.",
+      "The sofa is gray now, not blue."
+     ]
+    },
+    {
+     "re": "neighbor|borrow",
+     "say": [
+      "Can we borrow the neighbor’s vacuum?",
+      "I’ll ask Mr. Lee, he has a new one."
+     ]
+    },
+    {
+     "re": "broom|sweep|mop",
+     "say": [
+      "I’ll sweep the kitchen while you vacuum.",
+      "Then a quick mop."
+     ]
+    },
+    {
+     "re": "time|eight|party",
+     "say": [
+      "It’s six. Two hours, we can do it.",
+      "Guests at eight, we’re fine."
+     ]
+    },
+    {
+     "re": "done|clean|finished",
+     "say": [
+      "We finished in the nick of time.",
+      "Shower and party clothes, go!"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cleaning Helper",
+   "pose": "stand",
+   "goal": "You want to help, but you have allergies and dust makes you sneeze. You win if you help clean and protect yourself from the dust.",
+   "objectives": [
+    {
+     "text": "Offer to help",
+     "re": "i.?ll do|i.?ll sweep|i can|let me"
+    },
+    {
+     "text": "Mention your allergy",
+     "re": "allerg|sneeze|my nose|mask"
+    },
+    {
+     "text": "Notice the vacuum problem",
+     "re": "weird noise|smells|not working|full|dying cat|bag looks"
+    },
+    {
+     "text": "React to the dust",
+     "re": "achoo|sneez|dust|my eyes|cough"
+    },
+    {
+     "text": "Suggest a solution",
+     "re": "mask|neighbor|wet cloth|windows|mop"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "I’ll take the kitchen",
+     "re": "take the kitchen"
+    },
+    {
+     "label": "I’m allergic to dust",
+     "re": "allergic to dust"
+    },
+    {
+     "label": "it sounds like a dying cat",
+     "re": "dying cat"
+    },
+    {
+     "label": "achoo",
+     "re": "achoo"
+    },
+    {
+     "label": "my eyes are watering",
+     "re": "watering"
+    },
+    {
+     "label": "put on a mask",
+     "re": "a mask"
+    },
+    {
+     "label": "a damp cloth",
+     "re": "damp cloth"
+    },
+    {
+     "label": "good as new, the floor",
+     "re": "the floor"
+    }
+   ],
+   "starters": [
+    "I’ll take the kitchen with the broom.",
+    "Okay, but I’m allergic to dust, so I need a mask."
+   ],
+   "twistCard": "When your roommate keeps vacuuming, describe the bag bursting and a cloud of dust filling the room.",
+   "bank": [
+    "I’ll take the kitchen.",
+    "I’m allergic to dust.",
+    "I need a mask.",
+    "It sounds like a dying cat.",
+    "Is it smoking?",
+    "Achoo!",
+    "My eyes are watering.",
+    "Put on a mask too.",
+    "Use a damp cloth on the furniture.",
+    "Mr. Lee has a new vacuum.",
+    "I’ll ask Mr. Lee.",
+    "The floor looks good as new."
+   ],
+   "replies": [
+    {
+     "re": "vacuum|rug|plan",
+     "say": [
+      "I’ll take the kitchen with the broom.",
+      "Okay, but I’m allergic to dust."
+     ]
+    },
+    {
+     "re": "dust bunnies|sofa|corners",
+     "say": [
+      "I need a mask before I go near that.",
+      "Achoo! See?"
+     ]
+    },
+    {
+     "re": "suction|full|noise",
+     "say": [
+      "It sounds like a dying cat.",
+      "Maybe the bag is full."
+     ]
+    },
+    {
+     "re": "one more|still works",
+     "say": [
+      "Careful, that bag looks huge.",
+      "Are you sure?"
+     ]
+    },
+    {
+     "re": "exploded|dust|everywhere",
+     "say": [
+      "Achoo! My eyes are watering!",
+      "I can’t see anything!"
+     ]
+    },
+    {
+     "re": "windows|square one",
+     "say": [
+      "Put on a mask too. Here.",
+      "Use a damp cloth on the furniture, it catches the dust."
+     ]
+    },
+    {
+     "re": "neighbor|borrow|lee",
+     "say": [
+      "Mr. Lee has a new vacuum. I’ll knock on his door.",
+      "I’ll go, I need fresh air anyway."
+     ]
+    },
+    {
+     "re": "sweep|mop|kitchen",
+     "say": [
+      "The kitchen is done.",
+      "I’ll mop, water doesn’t make me sneeze."
+     ]
+    },
+    {
+     "re": "time|six|eight",
+     "say": [
+      "Two hours, we can do it.",
+      "Let’s hurry."
+     ]
+    },
+    {
+     "re": "done|finished|nick",
+     "say": [
+      "The floor looks good as new.",
+      "Happy birthday, now go get ready."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "Okay, the floors. My birthday party starts at eight, and twenty people are coming. Let’s vacuum the rug first."
+  },
+  {
+   "r": 1,
+   "t": "I’ll take the kitchen with the broom. But I’m allergic to dust, so I need a mask first."
+  },
+  {
+   "r": 0,
+   "t": "Good idea. Don’t forget under the sofa. Look at those dust bunnies."
+  },
+  {
+   "r": 1,
+   "t": "Achoo! See? Okay, mask on. Turn on the vacuum."
+  },
+  {
+   "r": 0,
+   "t": "It’s on, but it has no suction. I think the bag is full. Just one more minute, it still works a little."
+  },
+  {
+   "r": 1,
+   "t": "It sounds like a dying cat. Careful, that bag looks huge."
+  },
+  {
+   "r": 0,
+   "t": "What was that noise? It exploded! Dust everywhere!",
+   "twist": true
+  },
+  {
+   "r": 1,
+   "t": "Achoo! Achoo! My eyes are watering! I can’t see anything!"
+  },
+  {
+   "r": 0,
+   "t": "I can’t breathe. Open all the windows! The sofa is gray now, not blue. We’re back to square one."
+  },
+  {
+   "r": 1,
+   "t": "Put on a mask too, here. And use a damp cloth on the furniture, it catches the dust."
+  },
+  {
+   "r": 0,
+   "t": "We don’t have new bags. Can we borrow the neighbor’s vacuum?"
+  },
+  {
+   "r": 1,
+   "t": "Mr. Lee has a new vacuum. I’ll knock on his door, I need fresh air anyway."
+  },
+  {
+   "r": 0,
+   "t": "Perfect. I’ll start with the damp cloth on the sofa and the TV."
+  },
+  {
+   "r": 1,
+   "t": "He said yes! Here it is. You vacuum, and I’ll mop the kitchen. Water doesn’t make me sneeze."
+  },
+  {
+   "r": 0,
+   "t": "It’s 7:40. We finished in the nick of time. Thank you so much."
+  },
+  {
+   "r": 1,
+   "t": "The floor looks good as new. Happy birthday, now go get ready, and return Mr. Lee’s vacuum."
+  }
+ ]
+}
+</script>
+<script type="application/json" class="vx-mission">
+{
+ "v": 2,
+ "world": 2,
+ "title": "Doing the Laundry",
+ "scene": "home",
+ "role": "roommate",
+ "seconds": 150,
+ "setting": "A small laundry corner with a washer, a dryer and a basket of clothes. One roommate needs a clean work uniform for an early shift tomorrow.",
+ "twist": "the dryer stops halfway and won’t start again, so all the clothes are still wet",
+ "roles": [
+  {
+   "name": "Uniform Owner",
+   "pose": "stand",
+   "goal": "You need your uniform dry for your 6 a.m. hospital shift tomorrow. You win if the uniform is dry and ready before you go to bed.",
+   "objectives": [
+    {
+     "text": "Explain why the uniform is urgent",
+     "re": "uniform|tomorrow|shift|six|work"
+    },
+    {
+     "text": "Ask about the machines",
+     "re": "settings|cold|hot|cycle|how long"
+    },
+    {
+     "text": "React to the dryer stopping",
+     "re": "stopped|won.?t start|dead|wet|damp"
+    },
+    {
+     "text": "Try a solution",
+     "re": "hair dryer|iron|hang|rack|laundromat"
+    },
+    {
+     "text": "Get ready for tomorrow",
+     "re": "ready|hanger|folded|done|bed"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "my uniform is filthy",
+     "re": "filthy"
+    },
+    {
+     "label": "I’ll go to bed",
+     "re": "go to bed"
+    },
+    {
+     "label": "separate the colors",
+     "re": "separate the colors"
+    },
+    {
+     "label": "it just died on me",
+     "re": "died on me"
+    },
+    {
+     "label": "it’s still soaking wet",
+     "re": "soaking wet"
+    },
+    {
+     "label": "hang it up to dry",
+     "re": "hang it up"
+    },
+    {
+     "label": "an iron dries it faster",
+     "re": "iron"
+    },
+    {
+     "label": "bone dry",
+     "re": "bone dry"
+    }
+   ],
+   "starters": [
+    "My uniform is filthy and I work at six tomorrow.",
+    "Can I use the washer first? It’s urgent."
+   ],
+   "bank": [
+    "My uniform is filthy.",
+    "I work at six tomorrow.",
+    "Separate the colors, please.",
+    "Warm water or cold?",
+    "How long is the cycle?",
+    "The dryer just died on me.",
+    "It’s still soaking wet.",
+    "Can we hang it up to dry?",
+    "An iron dries it faster.",
+    "Use the hair dryer on the collar.",
+    "It’s bone dry now.",
+    "I’m going to bed."
+   ],
+   "replies": [
+    {
+     "re": "help|what.?s up|urgent",
+     "say": [
+      "My uniform is filthy and I work at six tomorrow.",
+      "I need it washed and dry tonight."
+     ]
+    },
+    {
+     "re": "colors|white|separate",
+     "say": [
+      "Separate the colors, please. My uniform is white.",
+      "Whites only in this load."
+     ]
+    },
+    {
+     "re": "water|temperature|cycle",
+     "say": [
+      "Warm water, normal cycle. How long is the cycle?",
+      "Forty minutes, then the dryer."
+     ]
+    },
+    {
+     "re": "dryer|start|button",
+     "say": [
+      "The dryer just died on me. It stopped halfway.",
+      "It won’t start again."
+     ]
+    },
+    {
+     "re": "wet|damp",
+     "say": [
+      "It’s still soaking wet.",
+      "Everything is damp."
+     ]
+    },
+    {
+     "re": "rack|hang|balcony",
+     "say": [
+      "Can we hang it up to dry? It’s cold outside, though.",
+      "On the rack, near the heater."
+     ]
+    },
+    {
+     "re": "iron|hair dryer|fast",
+     "say": [
+      "An iron dries it faster. And the hair dryer on the collar.",
+      "Good idea, steam off, high heat."
+     ]
+    },
+    {
+     "re": "laundromat|open",
+     "say": [
+      "The laundromat closes at ten, it’s nine thirty.",
+      "Too late for the laundromat."
+     ]
+    },
+    {
+     "re": "dry|feel|ready",
+     "say": [
+      "It’s bone dry now.",
+      "Almost, the pockets are a bit damp."
+     ]
+    },
+    {
+     "re": "bed|tomorrow|thanks",
+     "say": [
+      "I’m going to bed. Alarm at 4:45.",
+      "Thank you, you saved my shift."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Laundry Expert Roommate",
+   "pose": "stand",
+   "goal": "You know a lot about laundry and you want to help, but you also need to dry your gym clothes. You win if the uniform is ready and you agree on a plan for the broken dryer.",
+   "objectives": [
+    {
+     "text": "Give washing advice",
+     "re": "cold|warm|whites|delicate|detergent"
+    },
+    {
+     "text": "Share the machines",
+     "re": "after you|my turn|first|your load"
+    },
+    {
+     "text": "Check the broken dryer",
+     "re": "filter|lint|plug|button|reset"
+    },
+    {
+     "text": "Suggest how to dry the uniform",
+     "re": "iron|towel|roll|rack|heater"
+    },
+    {
+     "text": "Plan the repair",
+     "re": "landlord|repair|technician|tomorrow"
+    }
+   ],
+   "expressions": [
+    {
+     "label": "you go first",
+     "re": "you go first"
+    },
+    {
+     "label": "check the lint filter",
+     "re": "lint filter"
+    },
+    {
+     "label": "roll it in a towel",
+     "re": "in a towel"
+    },
+    {
+     "label": "squeeze out the water",
+     "re": "squeeze"
+    },
+    {
+     "label": "near the heater",
+     "re": "near the heater"
+    },
+    {
+     "label": "my gym clothes can wait",
+     "re": "can wait"
+    },
+    {
+     "label": "I’ll call a technician",
+     "re": "technician"
+    },
+    {
+     "label": "crisp and clean",
+     "re": "crisp"
+    }
+   ],
+   "starters": [
+    "You go first, your uniform is more important.",
+    "Okay, whites in cold or warm? Let me help."
+   ],
+   "twistCard": "Halfway through drying, describe the dryer stopping suddenly and not starting again.",
+   "bank": [
+    "You go first.",
+    "My gym clothes can wait.",
+    "White uniforms in warm water.",
+    "Use less detergent.",
+    "Check the lint filter.",
+    "Is it plugged in?",
+    "Press reset for five seconds.",
+    "Roll it in a towel.",
+    "Squeeze out the water.",
+    "Put it near the heater.",
+    "I’ll call a technician tomorrow.",
+    "It looks crisp and clean."
+   ],
+   "replies": [
+    {
+     "re": "uniform|filthy|six",
+     "say": [
+      "You go first, your uniform is more important.",
+      "My gym clothes can wait."
+     ]
+    },
+    {
+     "re": "colors|whites|separate",
+     "say": [
+      "White uniforms in warm water. Use less detergent.",
+      "No red socks, please."
+     ]
+    },
+    {
+     "re": "cycle|how long",
+     "say": [
+      "Forty minutes, then thirty in the dryer.",
+      "Normal cycle is fine."
+     ]
+    },
+    {
+     "re": "died|stopped|won.?t start",
+     "say": [
+      "Check the lint filter. Is it plugged in?",
+      "Press reset for five seconds."
+     ]
+    },
+    {
+     "re": "filter|reset|still",
+     "say": [
+      "Nothing. It’s broken.",
+      "The filter is clean, so it’s the machine."
+     ]
+    },
+    {
+     "re": "wet|damp|soaking",
+     "say": [
+      "Roll it in a towel and squeeze out the water.",
+      "Then put it near the heater."
+     ]
+    },
+    {
+     "re": "iron|hair dryer",
+     "say": [
+      "Good idea, the iron dries it fast.",
+      "I’ll do the collar with the hair dryer."
+     ]
+    },
+    {
+     "re": "laundromat",
+     "say": [
+      "Too late. We can do it here.",
+      "We don’t need the laundromat."
+     ]
+    },
+    {
+     "re": "landlord|repair",
+     "say": [
+      "I’ll call a technician tomorrow.",
+      "The landlord pays for appliances."
+     ]
+    },
+    {
+     "re": "dry|ready|done",
+     "say": [
+      "It looks crisp and clean.",
+      "Perfect. Now my gym clothes go on the rack."
+     ]
+    }
+   ]
+  }
+ ],
+ "example": [
+  {
+   "r": 0,
+   "t": "My uniform is filthy and I work at six tomorrow. Can I use the washer first? It’s urgent."
+  },
+  {
+   "r": 1,
+   "t": "You go first, your uniform is more important. My gym clothes can wait."
+  },
+  {
+   "r": 0,
+   "t": "Thanks. Warm water or cold? Separate the colors, please, my uniform is white."
+  },
+  {
+   "r": 1,
+   "t": "White uniforms in warm water. Use less detergent, it rinses better. Normal cycle, forty minutes."
+  },
+  {
+   "r": 0,
+   "t": "Perfect. Then thirty minutes in the dryer and I go to bed."
+  },
+  {
+   "r": 1,
+   "t": "Okay… wait, the dryer stopped. Halfway.",
+   "twist": true
+  },
+  {
+   "r": 0,
+   "t": "The dryer just died on me. It won’t start again. It’s still soaking wet!"
+  },
+  {
+   "r": 1,
+   "t": "Check the lint filter. Is it plugged in? Press reset for five seconds."
+  },
+  {
+   "r": 0,
+   "t": "Plugged in, filter clean, reset… nothing. It’s broken. And the laundromat closes at ten, it’s nine thirty."
+  },
+  {
+   "r": 1,
+   "t": "Then we do it here. Roll it in a towel and squeeze out the water."
+  },
+  {
+   "r": 0,
+   "t": "Okay, rolled and squeezed. Can we hang it up to dry near the heater?"
+  },
+  {
+   "r": 1,
+   "t": "Yes, near the heater, but that takes all night. An iron dries it faster."
+  },
+  {
+   "r": 0,
+   "t": "An iron dries it faster, true. High heat, no steam. And the hair dryer on the collar."
+  },
+  {
+   "r": 1,
+   "t": "I’ll do the collar with the hair dryer. And tomorrow I’ll call a technician, the landlord pays for appliances."
+  },
+  {
+   "r": 0,
+   "t": "It’s bone dry now. Thank you, you saved my shift."
+  },
+  {
+   "r": 1,
+   "t": "It looks crisp and clean. Go to bed. My gym clothes go on the rack."
+  }
+ ]
+}
+</script>
