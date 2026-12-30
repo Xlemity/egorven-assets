@@ -1,0 +1,10 @@
+{
+  "rules": [
+    ["\\b(menu|price list|on the board)\\b", "point", null, 1.8],
+    ["\\b(boarding pass|your pass)\\b", "give", "pass", 2.2],
+    ["\\b(your receipt|the receipt|sign here)\\b", "give", "doc", 2.2],
+    ["\\b(shake hands|handshake)\\b", "hand", null, 2.4]
+  ],
+  "service": {},
+  "sceneProp": {}
+}
